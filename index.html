@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tópicos Selectos II — Lic. Guillermo Ruiz Fernández</title>
+<meta name="description" content="Guía de estudio de Tópicos Selectos II: talento humano, Estado, organizaciones saludables y promoción de la salud, aplicada a la Central Hidroeléctrica Valentín Gómez Farías.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@380;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/driver.js@1.3.1/dist/driver.css">
+<style>
+  :root {
+    --paper: #f3efe4;
+    --paper-2: #e8e2d4;
+    --card: #fffdf8;
+    --ink: #17211c;
+    --muted: #5e675f;
+    --line: #d9d1c2;
+    --teal: #0e6b52;
+    --teal-deep: #0b3d30;
+    --copper: #b4532a;
+    --navy: #1c3d66;
+    --moss: #3e6b45;
+    --gold: #a6843d;
+    --shadow: 0 18px 40px rgba(23, 33, 28, .08);
+    --radius: 18px;
+    --nav: 68px;
+    --serif: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+    --sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 500px at 100% -10%, rgba(14, 107, 82, .08), transparent 60%),
+      radial-gradient(900px 420px at -10% 20%, rgba(180, 83, 42, .07), transparent 55%),
+      var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  img { max-width: 100%; }
+  a { color: var(--teal); }
+  a:hover { color: var(--copper); }
+  .skip {
+    position: absolute; left: 12px; top: -40px; background: var(--ink); color: white;
+    padding: 8px 12px; z-index: 20;
+  }
+  .skip:focus { top: 12px; }
+  .progress {
+    position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 40;
+    background: linear-gradient(90deg, var(--teal), var(--copper));
+  }
+  header.nav {
+    position: sticky; top: 0; z-index: 30;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 0 28px; height: var(--nav);
+    background: rgba(243, 239, 228, .9);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { display: flex; flex-direction: column; line-height: 1.15; text-decoration: none; color: inherit; }
+  .brand strong { font-family: var(--serif); font-weight: 640; font-size: 1.05rem; }
+  .brand span { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .nav-links { display: flex; gap: 6px; align-items: center; }
+  .nav-links a {
+    text-decoration: none; color: var(--ink); font-size: .92rem; font-weight: 500;
+    padding: 8px 10px; border-radius: 999px;
+  }
+  .nav-links a:hover, .nav-links a.active { background: var(--teal-deep); color: #f6f3ea; }
+  .header-end { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .tour-btn {
+    border: 0; background: var(--teal); color: #f6f3ea; border-radius: 999px;
+    padding: 8px 14px; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+  }
+  .tour-btn:hover { background: var(--teal-deep); }
+  .tour-btn:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+  .menu-btn {
+    display: none; border: 1px solid var(--line); background: var(--card);
+    border-radius: 12px; padding: 8px 12px; font: inherit; cursor: pointer;
+  }
+  .driver-popover {
+    background: #fffdf8; color: #17211c; border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(23, 33, 28, .16); font-family: var(--sans);
+  }
+  .driver-popover-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 520; }
+  .driver-popover-description { color: #314038; line-height: 1.5; }
+  .driver-popover-progress-text { color: #5e675f; }
+  .driver-popover .driver-popover-footer button {
+    border-radius: 999px; font-family: var(--sans); font-size: .9rem; text-shadow: none;
+  }
+  .driver-popover .driver-popover-footer button.driver-popover-next-btn {
+    background: #0e6b52; color: #f6f3ea; border: 0;
+  }
+  .driver-popover .driver-popover-footer button.driver-popover-prev-btn {
+    background: transparent; color: #17211c; border: 1px solid #d9d1c2;
+  }
+  .driver-popover-arrow { border-color: #fffdf8; }
+  .search-wrap { position: relative; }
+  .search-wrap input {
+    width: 220px; border: 1px solid var(--line); background: var(--card);
+    border-radius: 999px; padding: 9px 14px 9px 34px; font: inherit; font-size: .92rem; color: var(--ink);
+  }
+  .search-wrap input:focus { outline: 2px solid var(--teal); border-color: transparent; }
+  .search-wrap::before {
+    content: ""; position: absolute; left: 13px; top: 50%; width: 12px; height: 12px;
+    border: 1.6px solid var(--muted); border-radius: 50%; transform: translateY(-60%);
+  }
+  .search-wrap::after {
+    content: ""; position: absolute; left: 23px; top: 58%; width: 6px; height: 1.6px;
+    background: var(--muted); transform: rotate(40deg);
+  }
+  main { max-width: 1120px; margin: 0 auto; padding: 28px 22px 80px; }
+  .hero {
+    display: grid; grid-template-columns: 1.35fr .85fr; gap: 28px; align-items: end;
+    padding: 28px 0 18px;
+  }
+  .kicker {
+    letter-spacing: .14em; text-transform: uppercase; font-size: .75rem; font-weight: 600;
+    color: var(--teal); margin: 0 0 10px;
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 640; font-size: clamp(2.4rem, 5vw, 4.4rem);
+    line-height: .98; letter-spacing: -.03em; margin: 0 0 16px;
+  }
+  .lede { font-size: 1.12rem; color: #2c3832; max-width: 42rem; margin: 0 0 18px; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .pill {
+    background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 12px; font-size: .82rem; color: var(--muted);
+  }
+  .thesis {
+    background: var(--teal-deep); color: #f4efe4; border-radius: 28px; padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .thesis h2 { font-family: var(--serif); font-size: 1.45rem; margin: 0 0 8px; font-weight: 520; }
+  .thesis p { margin: 0 0 14px; color: #e4ddd0; }
+  .levels { display: grid; gap: 8px; }
+  .level {
+    display: grid; grid-template-columns: 36px 1fr; gap: 10px; align-items: center;
+    background: rgba(255,255,255,.06); border-radius: 14px; padding: 10px 12px;
+  }
+  .level b { display: block; font-weight: 600; }
+  .level span { color: #c9d5ce; font-size: .88rem; }
+  .num {
+    width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+    background: #e7c27a; color: var(--teal-deep); font-weight: 600;
+  }
+  .bridge {
+    margin-top: 10px; font-size: .92rem; color: #f0d7a4;
+  }
+  .viz-shell {
+    background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 16px;
+  }
+  .viz-layout { display: grid; grid-template-columns: 1.35fr .8fr; gap: 16px; align-items: stretch; }
+  .viz-stage {
+    background: var(--paper); border-radius: 20px; min-height: 380px; padding: 12px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .viz-stage svg { width: 100%; height: auto; display: block; }
+  .viz-node { cursor: pointer; }
+  .viz-node:focus-visible { outline: 3px solid #e7c27a; outline-offset: 3px; }
+  .viz-copy {
+    background: var(--teal-deep); color: #f4efe4; border-radius: 20px; padding: 18px 18px 16px;
+  }
+  .viz-copy h3 { font-family: var(--serif); font-weight: 520; margin: 0 0 8px; font-size: 1.45rem; }
+  .viz-copy p { margin: 0 0 10px; color: #e4ddd0; }
+  .viz-copy .stat {
+    font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: #f0d7a4; margin: 8px 0 4px;
+  }
+  .sliders { display: grid; gap: 12px; padding: 8px 10px 4px; }
+  .sliders label { display: grid; gap: 4px; font-size: .92rem; font-weight: 600; }
+  .sliders input[type="range"] { width: 100%; accent-color: var(--teal); }
+  .sliders span { font-weight: 500; color: var(--muted); }
+  .bars { display: grid; gap: 8px; padding: 4px 10px 10px; }
+  .bar-row { display: grid; grid-template-columns: 92px 1fr 42px; gap: 8px; align-items: center; font-size: .82rem; }
+  .bar { height: 10px; background: #ddd4c4; border-radius: 99px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--teal); border-radius: 99px; width: 0; }
+  .section-head { margin: 54px 0 18px; }
+  .section-head h2 {
+    font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.05; margin: 0 0 8px; letter-spacing: -.02em;
+  }
+  .section-head p { margin: 0; color: var(--muted); max-width: 46rem; }
+  .unit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .unit-card {
+    display: block; text-decoration: none; color: inherit; background: var(--card);
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 16px;
+    min-height: 180px; position: relative; overflow: hidden;
+  }
+  .unit-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .unit-card .idx {
+    font-family: var(--serif); font-size: 2.4rem; line-height: 1; color: var(--accent, var(--teal));
+  }
+  .unit-card h3 { margin: 8px 0 6px; font-size: 1.2rem; font-family: var(--serif); font-weight: 520; }
+  .unit-card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .unit {
+    margin-top: 28px; background: var(--card); border: 1px solid var(--line);
+    border-radius: 28px; padding: 26px 26px 12px; scroll-margin-top: 84px;
+  }
+  .unit-top { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; }
+  .eyebrow { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--accent, var(--teal)); }
+  .unit h2 { font-family: var(--serif); font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 4px 0 10px; letter-spacing: -.02em; }
+  .idea {
+    background: color-mix(in srgb, var(--accent, var(--teal)) 9%, white);
+    border-left: 4px solid var(--accent, var(--teal));
+    border-radius: 0 16px 16px 0; padding: 12px 16px; margin: 0 0 16px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .chips a {
+    text-decoration: none; font-size: .8rem; border: 1px solid var(--line); color: var(--ink);
+    border-radius: 999px; padding: 4px 10px; background: var(--paper);
+  }
+  .chips a:hover { border-color: var(--accent, var(--teal)); color: var(--accent, var(--teal)); }
+  details.topic {
+    border-top: 1px solid var(--line); padding: 4px 0;
+  }
+  details.topic summary {
+    cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px;
+    align-items: baseline; padding: 14px 2px; font-weight: 600;
+  }
+  details.topic summary::-webkit-details-marker { display: none; }
+  details.topic summary::after { content: "+"; color: var(--muted); font-weight: 500; font-size: 1.2rem; }
+  details.topic[open] summary::after { content: "–"; }
+  details.topic summary:focus-visible { outline: 2px solid var(--teal); border-radius: 8px; }
+  .body { padding: 0 2px 16px; color: #24302b; }
+  .body h4 { margin: 14px 0 6px; font-size: 1rem; }
+  .body ul, .body ol { margin: 8px 0 8px; padding-left: 1.15rem; }
+  .body li { margin: 4px 0; }
+  .note {
+    background: var(--paper); border-radius: 14px; padding: 12px 14px; margin: 12px 0;
+    font-size: .95rem;
+  }
+  .apply {
+    display: flex; justify-content: space-between; gap: 12px; align-items: center;
+    background: var(--ink); color: #f4efe4; border-radius: 16px; padding: 14px 16px; margin: 8px 0 18px;
+  }
+  .apply p { margin: 0; }
+  .apply a { color: #f0d7a4; font-weight: 600; white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 10px 0 6px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+  .vs article { border-radius: 16px; padding: 14px; background: var(--paper); }
+  .vs h4 { margin: 0 0 6px; font-family: var(--serif); font-weight: 520; }
+  .chain, .stack { display: grid; gap: 8px; margin: 10px 0; }
+  .chain { grid-template-columns: repeat(5, 1fr); }
+  .step, .layer {
+    background: var(--paper); border-radius: 14px; padding: 10px 12px;
+  }
+  .step strong, .layer strong { display: block; font-size: .95rem; }
+  .step span, .layer span { color: var(--muted); font-size: .85rem; }
+  .ladder { display: grid; gap: 6px; margin: 10px 0; }
+  .rung {
+    display: grid; grid-template-columns: 28px 1fr; gap: 8px; align-items: center;
+    background: var(--paper); border-radius: 12px; padding: 8px 10px;
+  }
+  .rung i {
+    font-style: normal; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    background: var(--teal-deep); color: #f4efe4; font-size: .8rem;
+  }
+  .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+  .time { border-top: 3px solid var(--accent, var(--navy)); padding-top: 8px; }
+  .time strong { display: block; }
+  .time span { color: var(--muted); font-size: .86rem; }
+  .cards3, .cards2 { display: grid; gap: 10px; margin: 10px 0; }
+  .cards3 { grid-template-columns: repeat(3, 1fr); }
+  .cards2 { grid-template-columns: 1fr 1fr; }
+  .mini {
+    background: var(--paper); border-radius: 16px; padding: 12px 14px;
+  }
+  .mini h4 { margin: 0 0 4px; font-family: var(--serif); font-weight: 520; }
+  .mini p { margin: 0; color: #314038; font-size: .94rem; }
+  .sem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .sem {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px 16px 8px;
+  }
+  .sem h3 { font-family: var(--serif); font-weight: 520; margin: 6px 0 4px; font-size: 1.25rem; }
+  .who { color: var(--muted); font-size: .86rem; margin: 0 0 8px; }
+  .reports { display: grid; gap: 8px; }
+  .rep {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 0 14px;
+  }
+  .rep summary { cursor: pointer; padding: 12px 0; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+  .rep summary::-webkit-details-marker { display: none; }
+  .tag {
+    font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: white;
+    background: var(--teal); border-radius: 999px; padding: 3px 8px; font-weight: 600; align-self: center;
+  }
+  .tag.u2 { background: var(--navy); }
+  .tag.u3 { background: var(--copper); }
+  .tag.u4 { background: var(--moss); }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .filters button, .ghost {
+    border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+    padding: 7px 12px; font: inherit; cursor: pointer;
+  }
+  .filters button.on, .ghost.on { background: var(--ink); color: #f4efe4; border-color: var(--ink); }
+  .glossary { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .term {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px;
+  }
+  .term strong { display: block; font-family: var(--serif); font-weight: 520; }
+  .term em { font-style: normal; color: var(--muted); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; }
+  .refs details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 16px 8px; margin-bottom: 8px; }
+  .refs summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+  .refs li { margin: 6px 0; font-size: .92rem; }
+  .count { color: var(--muted); font-size: .9rem; min-height: 1.2em; }
+  footer {
+    border-top: 1px solid var(--line); padding: 28px 22px 40px; color: var(--muted); font-size: .9rem;
+  }
+  footer .inner { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .hidden, .is-filtered, .is-miss { display: none !important; }
+  .empty { display: none; padding: 18px; color: var(--muted); }
+  @media (max-width: 860px) {
+    .menu-btn { display: inline-flex; }
+    .nav-links {
+      display: none; position: absolute; top: var(--nav); left: 0; right: 0;
+      flex-direction: column; align-items: stretch; background: var(--paper);
+      border-bottom: 1px solid var(--line); padding: 10px 16px 16px;
+    }
+    .nav-links.open { display: flex; }
+    .search-wrap input { width: 100%; }
+    .hero, .unit-grid, .vs, .cards3, .cards2, .sem-grid, .glossary, .timeline, .chain, .viz-layout { grid-template-columns: 1fr; }
+    .unit-top, .apply, footer .inner { flex-direction: column; align-items: flex-start; }
+    .unit { padding: 18px 16px 8px; }
+    header.nav { padding: 0 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="nav">
+  <a class="brand" href="#inicio">
+    <strong>Tópicos Selectos II</strong>
+    <span>Innovación social y bienestar</span>
+  </a>
+  <div class="header-end">
+  <nav class="nav-links" id="navLinks">
+    <a href="#mapa">Mapa</a>
+    <a href="#ver">Figuras</a>
+    <a href="#u1">Talento</a>
+    <a href="#u2">Estado</a>
+    <a href="#u3">Organizaciones</a>
+    <a href="#u4">Salud</a>
+    <a href="#central">La central</a>
+    <a href="#seminario">Seminario</a>
+    <a href="#glosario">Glosario</a>
+    <label class="search-wrap">
+      <input id="q" type="search" placeholder="Buscar tema o autor" aria-label="Buscar en la página">
+    </label>
+  </nav>
+  <button type="button" class="tour-btn" id="tourBtn">Recorrido</button>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menú</button>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div>
+      <p class="kicker">Maestría en Innovación Social y Gestión del Bienestar</p>
+      <h1>El bienestar se construye en tres niveles.</h1>
+      <p class="lede">Esta página reúne el curso de Tópicos Selectos II: el marco de las cuatro unidades, las respuestas aplicadas a la Central Hidroeléctrica Valentín Gómez Farías y las presentaciones del seminario. Sirve para estudiar, no solo para hojear.</p>
+      <div class="meta-row">
+        <span class="pill">Lic. Guillermo Ruiz Fernández</span>
+        <span class="pill">Docente: Dr. Jorge Alfredo Jiménez Torres</span>
+      </div>
+    </div>
+    <aside class="thesis">
+      <h2>El hilo del curso</h2>
+      <p>Las personas, las organizaciones y el Estado se influyen entre sí. La innovación social es el mecanismo que los conecta: nuevas formas de organizar recursos, decisiones y participación.</p>
+      <div class="levels">
+        <div class="level"><div class="num">1</div><div><b>Personas</b><span>Talento, capacidades y compromiso</span></div></div>
+        <div class="level"><div class="num">2</div><div><b>Organizaciones</b><span>Clima, cultura, liderazgo y salud</span></div></div>
+        <div class="level"><div class="num">3</div><div><b>Estado y sociedad</b><span>Instituciones, política social y salud pública</span></div></div>
+      </div>
+      <p class="bridge">El resultado que se busca es bienestar: físico, mental, social y con libertades reales para vivir la vida que cada quien valora.</p>
+    </aside>
+  </section>
+
+  <section id="ver">
+    <div class="section-head">
+      <h2>Figuras para recorrer el curso</h2>
+      <p>Cuatro visualizaciones. Toca un nodo, una capa o mueve los controles: el recuadro explica qué estás viendo y por qué importa.</p>
+    </div>
+    <div class="viz-shell">
+      <div class="filters" id="vizTabs" role="tablist">
+        <button class="on" type="button" data-viz="hilo" role="tab">Hilo del curso</button>
+        <button type="button" data-viz="cambio" role="tab">Teoría del cambio</button>
+        <button type="button" data-viz="capas" role="tab">Determinantes</button>
+        <button type="button" data-viz="idh" role="tab">Índice de desarrollo</button>
+      </div>
+      <div class="viz-layout">
+        <div class="viz-stage" id="vizStage"></div>
+        <aside class="viz-copy" id="vizCopy" aria-live="polite"></aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="mapa">
+    <div class="section-head">
+      <h2>Cuatro unidades, un solo argumento</h2>
+      <p>Cada unidad abre con su idea central. Dentro, los temas se despliegan. Al final de cada una hay un puente hacia lo que esto significa en la central hidroeléctrica.</p>
+    </div>
+    <div class="unit-grid">
+      <a class="unit-card" href="#u1" style="--accent:#0e6b52">
+        <div class="idx">01</div>
+        <h3>Gestión del talento humano</h3>
+        <p>Las personas no son un costo. Son conocimiento, capacidad y compromiso dentro de un ecosistema de reglas e instituciones.</p>
+      </a>
+      <a class="unit-card" href="#u2" style="--accent:#1c3d66">
+        <div class="idx">02</div>
+        <h3>El Estado moderno</h3>
+        <p>El Estado sigue siendo garante del bienestar, pero ya no puede lograrlo solo. Gobernanza, política social y rendición de cuentas.</p>
+      </a>
+      <a class="unit-card" href="#u3" style="--accent:#b4532a">
+        <div class="idx">03</div>
+        <h3>Organizaciones saludables</h3>
+        <p>Cómo piensan, sienten y actúan las personas en el trabajo depende del liderazgo, el clima y la cultura.</p>
+      </a>
+      <a class="unit-card" href="#u4" style="--accent:#3e6b45">
+        <div class="idx">04</div>
+        <h3>Salud y desarrollo social</h3>
+        <p>La salud no se produce solo en los hospitales. Se construye donde las personas nacen, viven, estudian y trabajan.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- UNIDAD 1 -->
+  <article class="unit" id="u1" style="--accent:#0e6b52">
+    <div class="unit-top">
+      <div>
+        <div class="eyebrow">Unidad 1</div>
+        <h2>Gestión del talento humano en las organizaciones</h2>
+      </div>
+    </div>
+    <p class="idea">Las personas no son un recurso más ni un costo: portan conocimiento, capacidades y compromiso que generan valor para la organización y para la sociedad. Gestionar el talento es atraerlo, desarrollarlo y retenerlo dentro de un ecosistema que condiciona lo que una organización puede hacer.</p>
+    <div class="chips">
+      <a href="#t11">Instituciones</a>
+      <a href="#t12">Capital y talento</a>
+      <a href="#t13">Ecosistema</a>
+      <a href="#t14">ONG</a>
+      <a href="#t15">Teoría del cambio</a>
+      <a href="#t16">Código abierto</a>
+      <a href="#t17">Empoderamiento</a>
+    </div>
+
+    <details class="topic" id="t11" open data-topic>
+      <summary>1.1 La perspectiva institucional</summary>
+      <div class="body">
+        <p>Las organizaciones no actúan solo por eficiencia. También buscan <strong>legitimidad</strong> ante su entorno. Para Douglass North (1990), las instituciones son “las reglas del juego”: normas formales, como leyes y reglamentos, e informales, como costumbres y valores. Las organizaciones son los jugadores que operan dentro de esas reglas.</p>
+        <p>W. Richard Scott (2014) distingue tres pilares. Sirven para leer cualquier área de trabajo, incluida una central de CFE.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Pilar</th><th>Qué regula</th><th>Ejemplo en talento</th></tr></thead>
+            <tbody>
+              <tr><td>Regulativo</td><td>Leyes, sanciones, incentivos</td><td>Ley Federal del Trabajo y NOM-035-STPS-2018</td></tr>
+              <tr><td>Normativo</td><td>Valores, ética profesional, expectativas de rol</td><td>Códigos de ética y certificaciones</td></tr>
+              <tr><td>Cultural-cognitivo</td><td>Creencias que se dan por sentadas</td><td>“El buen empleado se queda tarde”</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>DiMaggio y Powell (1983) muestran que las organizaciones de un mismo campo tienden a parecerse. Ese <strong>isomorfismo</strong> llega por tres vías: coercitiva (la ley o quien financia obliga), mimética (se imita a quien parece exitoso cuando hay incertidumbre) y normativa (la misma formación profesional). Por eso ciertas prácticas de recursos humanos se adoptan aunque no siempre funcionen.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t12" data-topic>
+      <summary>1.2 Capital humano y talento humano</summary>
+      <div class="body">
+        <p>No son lo mismo, y tampoco se excluyen. El capital humano mide la inversión. El talento humano mira a la persona como socia.</p>
+        <div class="vs">
+          <article>
+            <h4>Capital humano</h4>
+            <p>Schultz (1961) y Becker (1964). La educación, la capacitación y la salud son inversiones que elevan la productividad. La persona se ve como un activo. Los indicadores típicos son años de escolaridad, horas de curso y productividad. El riesgo es reducir a alguien a un insumo.</p>
+          </article>
+          <article>
+            <h4>Talento humano</h4>
+            <p>Chiavenato (2009) y la tradición de Ulrich. La persona es socia: conocimientos, habilidades, juicio, actitud y compromiso en un contexto. Se mira desempeño, engagement, retención, bienestar e innovación. El riesgo es idealizar sin medir resultados.</p>
+          </article>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t13" data-topic>
+      <summary>1.3 Procesos y ecosistema</summary>
+      <div class="body">
+        <p>Chiavenato organiza la gestión en seis procesos. El ecosistema recuerda que la organización no desarrolla sola a las personas: comparte esa tarea con escuelas, gobierno, sindicatos, sociedad civil y plataformas.</p>
+        <div class="cards3">
+          <div class="mini"><h4>Integrar</h4><p>Reclutar y seleccionar.</p></div>
+          <div class="mini"><h4>Organizar</h4><p>Diseñar puestos y evaluar desempeño.</p></div>
+          <div class="mini"><h4>Recompensar</h4><p>Remuneración y beneficios.</p></div>
+          <div class="mini"><h4>Desarrollar</h4><p>Capacitación y carrera.</p></div>
+          <div class="mini"><h4>Retener</h4><p>Relaciones, higiene, seguridad y calidad de vida.</p></div>
+          <div class="mini"><h4>Monitorear</h4><p>Sistemas de información y auditoría.</p></div>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Actor</th><th>Papel</th><th>En México</th></tr></thead>
+            <tbody>
+              <tr><td>Personas colaboradoras</td><td>Aportan competencias y cuidan su carrera</td><td>Personal, voluntariado, practicantes</td></tr>
+              <tr><td>Organización</td><td>Diseña puestos, cultura y condiciones</td><td>Empresas, dependencias, OSC</td></tr>
+              <tr><td>Talento y líderes</td><td>Traducen la estrategia en prácticas</td><td>Recursos Humanos y mandos</td></tr>
+              <tr><td>Educación</td><td>Forma y certifica</td><td>Universidades, CONOCER, tecnológicos</td></tr>
+              <tr><td>Gobierno</td><td>Regula, protege y financia</td><td>STPS, IMSS, programas de empleo</td></tr>
+              <tr><td>Sindicatos y colegios</td><td>Intereses colectivos y normas de oficio</td><td>Sindicatos y colegios de profesionistas</td></tr>
+              <tr><td>Sociedad civil</td><td>Inclusión, comunidad, voluntariado</td><td>OSC y fundaciones</td></tr>
+              <tr><td>Intermediarios</td><td>Conectan oferta y demanda</td><td>Bolsas, consultoras, plataformas</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t14" data-topic>
+      <summary>1.4 Las ONG y el tercer sector</summary>
+      <div class="body">
+        <p>Las organizaciones de la sociedad civil forman un tercer sector, distinto del Estado y del mercado. Salamon y Anheier (1997) las describen como entidades organizadas, privadas, sin reparto de utilidades, autogobernadas y con participación voluntaria. En México, la Ley Federal de Fomento a las Actividades de las OSC (2004) reconoce su aporte al interés público.</p>
+        <p>Su reto de talento es particular: combinan personal remunerado y voluntario, operan con recursos limitados y dependen de la motivación por la causa. El sentido y el desarrollo pesan tanto como el sueldo. La gobernanza concreta de estas organizaciones se desarrolla en el seminario.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t15" data-topic>
+      <summary>1.5 La teoría del cambio</summary>
+      <div class="body">
+        <p>Carol Weiss (1995) la propone como herramienta de planeación y evaluación: hace explícito cómo y por qué una intervención producirá el cambio deseado. Se construye de atrás hacia adelante, desde el impacto.</p>
+        <div class="chain">
+          <div class="step"><strong>Insumos</strong><span>Personas, dinero, materiales</span></div>
+          <div class="step"><strong>Actividades</strong><span>Lo que se hace</span></div>
+          <div class="step"><strong>Productos</strong><span>Talleres, servicios, materiales</span></div>
+          <div class="step"><strong>Resultados</strong><span>Cambios de saber, conducta o condición</span></div>
+          <div class="step"><strong>Impacto</strong><span>Cambio de largo plazo</span></div>
+        </div>
+        <p>Entre cada eslabón hay <strong>supuestos</strong>: condiciones que deben cumplirse para que uno lleve al siguiente. Su valor para la innovación social es obligar a mostrar esos supuestos, construir la ruta con los actores y medir resultados, no solo actividades. La presentación de Andrea Aguilar añade que este instrumento es participativo y complementa al marco lógico, más lineal y orientado a indicadores.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t16" data-topic>
+      <summary>1.6 El modelo de código abierto</summary>
+      <div class="body">
+        <p>Nació en el software: el código se comparte para usarlo, mejorarlo y redistribuirlo. Eric Raymond (1999) contrastó el “bazar” colaborativo con la “catedral” jerárquica. Yochai Benkler (2006) lo generalizó como producción entre pares sobre bienes comunes. Henry Chesbrough (2003) lo llevó a las empresas como innovación abierta.</p>
+        <p>Aplicado a la innovación social significa conocimiento reutilizable, colaboración horizontal, mejora continua con la retroalimentación de la comunidad y soluciones que pueden replicarse en otro territorio.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t17" data-topic>
+      <summary>1.7 Empoderamiento</summary>
+      <div class="body">
+        <p>Es el proceso por el cual personas, organizaciones y comunidades ganan control sobre lo que les afecta (Rappaport, 1987). Zimmerman (2000) lo mira en tres niveles. Amartya Sen (1999) lo traduce como ampliar las libertades reales para vivir la vida que se valora.</p>
+        <div class="cards3">
+          <div class="mini"><h4>Individual</h4><p>Percepción de control y competencia propia.</p></div>
+          <div class="mini"><h4>Organizacional</h4><p>Estructuras que permiten participar y decidir.</p></div>
+          <div class="mini"><h4>Comunitario</h4><p>Acción colectiva para mejorar la vida en común.</p></div>
+        </div>
+        <p>La teoría del cambio empodera cuando la comunidad construye la ruta y los indicadores. El código abierto, cuando distribuye el conocimiento y la autoría. Las ONG, cuando organizan la acción colectiva y dan voz a quien estaba fuera.</p>
+      </div>
+    </details>
+    <div class="apply"><p>En la central, estas ideas se vuelven reglas de flota, escalafón, sindicato y un repositorio compartido de conocimiento operativo.</p><a href="#central">Ver en la central</a></div>
+  </article>
+
+  <!-- UNIDAD 2 -->
+  <article class="unit" id="u2" style="--accent:#1c3d66">
+    <div class="eyebrow">Unidad 2</div>
+    <h2>El Estado moderno y sus instituciones</h2>
+    <p class="idea">El Estado moderno es el principal garante del bienestar colectivo, pero ya no puede lograrlo solo. Su legitimidad depende de servicios públicos de calidad, de rendir cuentas y de abrir espacios para que la ciudadanía diseñe, vigile y mejore las políticas.</p>
+    <div class="chips">
+      <a href="#t21">Estado</a>
+      <a href="#t22">Gobernanza</a>
+      <a href="#t23">Política social</a>
+      <a href="#t24">Servicios públicos</a>
+      <a href="#t25">Responsabilidad</a>
+      <a href="#t26">Lectura</a>
+    </div>
+
+    <details class="topic" id="t21" open data-topic>
+      <summary>2.1 El Estado moderno</summary>
+      <div class="body">
+        <p>Para Max Weber, el Estado moderno es la comunidad política que reclama con éxito el monopolio de la violencia física legítima en un territorio. Se apoya en una burocracia racional-legal: funcionarios profesionales, reglas escritas, jerarquía y procedimientos impersonales. Sus elementos clásicos son población, territorio, gobierno y orden jurídico.</p>
+        <div class="timeline">
+          <div class="time"><strong>Liberal, s. XIX</strong><span>Garante del orden y la propiedad. Intervención mínima.</span></div>
+          <div class="time"><strong>Bienestar, 1945–1970</strong><span>Proveedor de derechos sociales universales.</span></div>
+          <div class="time"><strong>Regulador, 1980–2000</strong><span>Promotor del mercado, privatización y focalización.</span></div>
+          <div class="time"><strong>En red, s. XXI</strong><span>Articula a públicos, privados y sociales. Gobernanza y cocreación.</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t22" data-topic>
+      <summary>2.2 Gobernabilidad y gobernanza</summary>
+      <div class="body">
+        <div class="vs">
+          <article>
+            <h4>Gobernabilidad</h4>
+            <p>Capacidad de un gobierno para atender demandas con eficacia y legitimidad. Camou (2001) la define como equilibrio dinámico entre demandas sociales y capacidad de respuesta.</p>
+          </article>
+          <article>
+            <h4>Gobernanza</h4>
+            <p>Modo de gobernar en el que el gobierno dirige junto con empresas, organizaciones civiles y ciudadanía (Aguilar Villanueva, 2006).</p>
+          </article>
+        </div>
+        <h4>Condiciones para que la innovación social empodere</h4>
+        <ul>
+          <li><strong>Normativas:</strong> Estado de derecho, transparencia, consultas, presupuestos participativos, iniciativa ciudadana, protección de datos y reconocimiento jurídico de las OSC.</li>
+          <li><strong>Institucionales:</strong> servicio civil meritocrático, órganos de control independientes, capacidades locales, laboratorios de innovación, datos abiertos y espacios formales de cocreación.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="topic" id="t23" data-topic>
+      <summary>2.3 La política social</summary>
+      <div class="body">
+        <p>Es el conjunto de decisiones del Estado para garantizar bienestar, reducir desigualdades y hacer efectivos los derechos sociales. En México, la Ley General de Desarrollo Social (2004) fija principios y evaluación.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Enfoque</th><th>Lógica</th><th>Riesgo</th></tr></thead>
+            <tbody>
+              <tr><td>Asistencialista</td><td>Ayuda puntual ante la carencia</td><td>Dependencia y clientelismo</td></tr>
+              <tr><td>Focalizado</td><td>Apoyo a los grupos más pobres</td><td>Exclusión de quien no califica y estigma</td></tr>
+              <tr><td>Universal</td><td>Derechos iguales para toda la población</td><td>Alto costo fiscal</td></tr>
+              <tr><td>De derechos</td><td>La persona es titular de derechos exigibles</td><td>Exige instituciones fuertes y presupuesto sostenido</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Reformular una política desde la innovación social recorre el ciclo —agenda, diseño, implementación y evaluación— con otra lógica: diagnóstico con evidencia y con la voz de quien vive el problema, cocreación, enfoque de derechos, género e interculturalidad, pertinencia territorial, pilotaje, sostenibilidad y evaluación de impacto.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t24" data-topic>
+      <summary>2.4 Servicios públicos e innovación gubernamental</summary>
+      <div class="body">
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Paradigma</th><th>Referentes</th><th>El ciudadano es…</th><th>Valor central</th></tr></thead>
+            <tbody>
+              <tr><td>Administración burocrática</td><td>Weber</td><td>Administrado</td><td>Legalidad y procedimiento</td></tr>
+              <tr><td>Nueva Gestión Pública</td><td>Hood; Osborne y Gaebler</td><td>Cliente</td><td>Eficiencia y resultados</td></tr>
+              <tr><td>Nuevo Servicio Público</td><td>Denhardt y Denhardt; Moore</td><td>Ciudadano y coproductor</td><td>Valor público y participación</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Mark Moore (1995) sostiene que el gestor público crea <strong>valor público</strong>: resultados que la ciudadanía valora y que justifican el uso de recursos y autoridad. Hoy eso se expresa en gobierno abierto, gobierno digital, simplificación y gestión por resultados.</p>
+        <h4>Vigilar, además de proponer</h4>
+        <ul>
+          <li>Contraloría social: la Ley General de Desarrollo Social, artículo 69, reconoce a los beneficiarios para verificar metas y recursos, con comités.</li>
+          <li>Observatorios ciudadanos, testigos sociales en contrataciones, presupuesto participativo con seguimiento de obras.</li>
+          <li>Auditoría social, datos abiertos y quejas con respuesta obligatoria.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="topic" id="t25" data-topic>
+      <summary>2.5 La responsabilidad en el servicio público</summary>
+      <div class="body">
+        <p>Andreas Schedler (2004) descompone la rendición de cuentas en tres actos: <strong>información</strong> (qué se hizo), <strong>justificación</strong> (por qué) y <strong>sanción</strong> (qué pasa si no se cumple). Guillermo O’Donnell distingue la rendición vertical —ciudadanía y elecciones— de la horizontal —control entre poderes y órganos autónomos—.</p>
+        <p>En México, el Sistema Nacional Anticorrupción (2015) y la Ley General de Responsabilidades Administrativas (2016) fijan principios de las personas servidoras públicas: legalidad, honradez, lealtad, imparcialidad y eficiencia, entre otros.</p>
+        <div class="stack">
+          <div class="layer"><strong>De cumplir procedimientos</strong><span>a crear valor público medible.</span></div>
+          <div class="layer"><strong>De decidir para la ciudadanía</strong><span>a decidir con ella.</span></div>
+          <div class="layer"><strong>De la discrecionalidad</strong><span>al servicio profesional de carrera.</span></div>
+          <div class="layer"><strong>De la opacidad</strong><span>a la transparencia proactiva y los datos abiertos.</span></div>
+          <div class="layer"><strong>De la cultura del trámite</strong><span>a la cultura de servicio centrada en la persona.</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t26" data-topic>
+      <summary>2.6 Lectura: modernizar para democratizar</summary>
+      <div class="body">
+        <p>Yunching Lau Li (2022) estudia cómo gobiernos locales de Lima Centro cumplen la Política Nacional de Modernización de la Gestión Pública. Concluye que esa política impulsa innovación orientada a resultados, pero solo con voluntad política y colaboración entre Estado, sociedad civil, sector privado y ciudadanía. El hallazgo no se generaliza: viene de pocos municipios.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Problema</th><th>Reto</th></tr></thead>
+            <tbody>
+              <tr><td>Insatisfacción con la calidad de los servicios</td><td>Gestión por resultados y valor público</td></tr>
+              <tr><td>Desconfianza en la transparencia</td><td>Gobierno abierto y rendición de cuentas</td></tr>
+              <tr><td>Coordinación lenta entre niveles</td><td>Articulación interinstitucional</td></tr>
+              <tr><td>Sin plan de gobierno digital</td><td>Gobierno electrónico y simplificación</td></tr>
+              <tr><td>Resistencia al cambio</td><td>Enfoque sistémico, servicio civil y ética</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Tres ejes transversales: gobierno abierto, gobierno electrónico y articulación interinstitucional.</p>
+      </div>
+    </details>
+    <div class="apply"><p>CFE es un brazo del Estado en un servicio esencial. Desde 2025 es empresa pública del Estado, con el principio de justicia energética.</p><a href="#r6">Ver respuestas</a></div>
+  </article>
+
+  <!-- UNIDAD 3 -->
+  <article class="unit" id="u3" style="--accent:#b4532a">
+    <div class="eyebrow">Unidad 3</div>
+    <h2>Comportamiento organizacional y organizaciones saludables</h2>
+    <p class="idea">La forma en que las personas piensan, sienten y actúan en el trabajo depende de su liderazgo, su clima y su cultura. Una organización saludable invierte de manera intencional en los tres para lograr personas sanas y resultados sostenibles.</p>
+    <div class="chips">
+      <a href="#t31">Comportamiento</a>
+      <a href="#t32">Inclusión</a>
+      <a href="#t33">Clima</a>
+      <a href="#t34">Cultura</a>
+      <a href="#t35">Comparar</a>
+      <a href="#t36">Cambio</a>
+      <a href="#t37">HERO</a>
+    </div>
+
+    <details class="topic" id="t31" open data-topic>
+      <summary>3.1 Comportamiento organizacional</summary>
+      <div class="body">
+        <p>Robbins y Judge (2017) lo definen como el estudio del efecto que individuos, grupos y estructura tienen sobre la conducta dentro de las organizaciones, para mejorar su eficacia. Sus resultados son desempeño, satisfacción, compromiso, rotación, ausentismo y bienestar.</p>
+        <div class="cards3">
+          <div class="mini"><h4>Individual</h4><p>Personalidad, percepción, actitudes, motivación, emociones y aprendizaje.</p></div>
+          <div class="mini"><h4>Grupal</h4><p>Comunicación, liderazgo, poder, conflicto, equipos y decisiones.</p></div>
+          <div class="mini"><h4>Organizacional</h4><p>Estructura, cultura, clima, políticas de personal y cambio.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t32" data-topic>
+      <summary>3.2 Gestión e inclusión de las personas</summary>
+      <div class="body">
+        <p>Rensis Likert (1967) ordenó los sistemas de gestión de menor a mayor participación: autoritario explotador, autoritario benevolente, consultivo y participativo. El participativo se asoció con más productividad y satisfacción.</p>
+        <p>La inclusión en la operación puede escalar: informar, consultar, involucrar, colaborar y empoderar. También significa igualdad de oportunidades sin distinción de género, edad, discapacidad u origen. Es real cuando hay información compartida, espacios formales, liderazgo que delega, reconocimiento y capacitación para participar. El seminario de diversidad epistémica precisa la diferencia entre estar presente y poder cambiar una decisión.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t33" data-topic>
+      <summary>3.3 Clima y liderazgo</summary>
+      <div class="body">
+        <p>El clima es la percepción compartida del ambiente de trabajo: cómo se sienten las personas tratadas, apoyadas y valoradas. Litwin y Stringer (1968) propusieron nueve dimensiones: estructura, responsabilidad, recompensa, riesgo, calidez, apoyo, estándares, conflicto e identidad.</p>
+        <p>El liderazgo es el factor que más influye, porque el líder traduce las políticas en experiencias diarias.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Enfoque</th><th>Autor</th><th>Rasgo</th><th>Efecto en el clima</th></tr></thead>
+            <tbody>
+              <tr><td>Transaccional</td><td>Bass, 1985</td><td>Recompensa a cambio de cumplimiento</td><td>Orden y claridad; poco compromiso extra</td></tr>
+              <tr><td>Transformacional</td><td>Bass, 1985</td><td>Inspira, estimula y atiende a cada persona</td><td>Compromiso, innovación y confianza</td></tr>
+              <tr><td>Situacional</td><td>Hersey y Blanchard, 1969</td><td>Ajusta el estilo a la madurez</td><td>Autonomía progresiva</td></tr>
+              <tr><td>De servicio</td><td>Greenleaf, 1977</td><td>Sirve al crecimiento del equipo</td><td>Bienestar, cooperación y sentido</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t34" data-topic>
+      <summary>3.4 Cultura organizacional</summary>
+      <div class="body">
+        <p>Edgar Schein (2010) la define como el patrón de supuestos básicos que un grupo aprendió al resolver sus problemas de adaptación externa e integración interna, y que enseña a los nuevos como la forma correcta de percibir, pensar y sentir.</p>
+        <div class="cards3">
+          <div class="mini"><h4>Artefactos</h4><p>Lo visible: espacios, vestimenta, rituales, lenguaje, logotipos.</p></div>
+          <div class="mini"><h4>Valores declarados</h4><p>Misión, visión, códigos y filosofía.</p></div>
+          <div class="mini"><h4>Supuestos básicos</h4><p>Creencias inconscientes que de verdad guían la conducta.</p></div>
+        </div>
+        <p>Cameron y Quinn (2011) clasifican cuatro culturas con el Marco de Valores en Competencia: <strong>clan</strong> (colaboración), <strong>adhocracia</strong> (innovación), <strong>mercado</strong> (resultados) y <strong>jerarquía</strong> (control). El instrumento OCAI diagnostica la cultura actual y la deseada. Gestionarla exige diagnóstico, líderes que modelen los valores, sistemas alineados y tiempo: los supuestos cambian despacio.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t35" data-topic>
+      <summary>3.5 Cultura y comportamiento, lado a lado</summary>
+      <div class="body">
+        <div class="scroll">
+          <table>
+            <thead><tr><th></th><th>Cultura</th><th>Comportamiento</th></tr></thead>
+            <tbody>
+              <tr><td>Qué es</td><td>Supuestos, valores y significados compartidos</td><td>Estudio de la conducta de personas y grupos</td></tr>
+              <tr><td>Naturaleza</td><td>Colectiva y simbólica</td><td>Observable y medible</td></tr>
+              <tr><td>Nivel</td><td>Organizacional</td><td>Individual, grupal y organizacional</td></tr>
+              <tr><td>Tiempo</td><td>Estable; cambia en años</td><td>Dinámico; cambia en semanas o meses</td></tr>
+              <tr><td>Función</td><td>Identidad, cohesión y sentido</td><td>Explica desempeño, satisfacción y rotación</td></tr>
+              <tr><td>Cómo se estudia</td><td>Etnografía, entrevistas, OCAI</td><td>Clima, desempeño, indicadores de personas</td></tr>
+              <tr><td>Relación</td><td>Es el marco que orienta</td><td>Es la expresión cotidiana de la cultura</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t36" data-topic>
+      <summary>3.6 Gestión del cambio</summary>
+      <div class="body">
+        <p>Kurt Lewin (1951) describe tres fases: descongelar (crear conciencia), mover (implementar) y recongelar (institucionalizar). John Kotter (1996) lo detalla en ocho pasos: urgencia, coalición guía, visión, comunicación, eliminar obstáculos, logros de corto plazo, consolidar y anclar en la cultura.</p>
+        <p>La resistencia es normal: miedo a lo desconocido, pérdida de control o de estatus, falta de información. Se reduce con comunicación, participación y apoyo.</p>
+        <p>Para que un cambio basado en comportamiento y cultura tenga impacto social hace falta un diagnóstico riguroso, un propósito social, la participación de quien vivirá el cambio, valor compartido (Porter y Kramer, 2011), una teoría del cambio con indicadores de impacto y sostenibilidad cultural, más allá del proyecto puntual.</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t37" data-topic>
+      <summary>3.7 Organizaciones saludables: el modelo HERO</summary>
+      <div class="body">
+        <p>Salanova y colaboradoras (2012) definen una organización saludable y resiliente como la que realiza esfuerzos sistemáticos, planificados y proactivos para mejorar la salud de sus empleados y de la organización, mediante el diseño del trabajo, el ambiente social y el desarrollo de las personas.</p>
+        <div class="cards3">
+          <div class="mini"><h4>Recursos</h4><p>Autonomía, apoyo social, liderazgo positivo, conciliación y carrera.</p></div>
+          <div class="mini"><h4>Personas saludables</h4><p>Engagement, autoeficacia, resiliencia, emociones positivas y confianza.</p></div>
+          <div class="mini"><h4>Resultados</h4><p>Desempeño, calidad, responsabilidad social y buena relación con el entorno.</p></div>
+        </div>
+        <p>La OMS (2010) propone cuatro áreas: ambiente físico, ambiente psicosocial, recursos personales de salud y participación de la empresa en la comunidad. En México, la NOM-035-STPS-2018 obliga a identificar y prevenir factores de riesgo psicosocial y a promover un entorno organizacional favorable.</p>
+      </div>
+    </details>
+    <div class="apply"><p>En la central conviven confianza y sindicato. El estilo de jefatura decide si Servicios Generales es parte de la operación o solo un trámite.</p><a href="#r10">Ver respuestas</a></div>
+  </article>
+
+  <!-- UNIDAD 4 -->
+  <article class="unit" id="u4" style="--accent:#3e6b45">
+    <div class="eyebrow">Unidad 4</div>
+    <h2>Promoción de la salud y desarrollo social</h2>
+    <p class="idea">La salud no se produce solo en los hospitales: se construye donde las personas nacen, viven, estudian y trabajan. Promoverla es dar medios para controlar sus determinantes. Por eso es inseparable del desarrollo social, de las políticas públicas y de organizaciones que cuidan a quienes trabajan en ellas.</p>
+    <div class="chips">
+      <a href="#t41">Bienestar</a>
+      <a href="#t42">Promoción</a>
+      <a href="#t43">Determinantes</a>
+      <a href="#t44">Trabajo</a>
+      <a href="#t45">Desarrollo</a>
+    </div>
+
+    <details class="topic" id="t41" open data-topic>
+      <summary>4.1 Salud y bienestar</summary>
+      <div class="body">
+        <p>La OMS (1948) define la salud como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de enfermedad. El bienestar tiene dos tradiciones: el <strong>subjetivo</strong> (satisfacción con la vida y balance emocional; Diener, 1984) y el <strong>psicológico</strong> (autonomía, propósito, crecimiento, relaciones, dominio del entorno y autoaceptación; Ryff, 1989).</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t42" data-topic>
+      <summary>4.2 Promoción de la salud</summary>
+      <div class="body">
+        <p>La Carta de Ottawa (OMS, 1986) define la promoción como el proceso que da a los pueblos los medios para mejorar su salud y ejercer mayor control sobre ella. Cinco áreas de acción: políticas públicas saludables, entornos que apoyen la salud, acción comunitaria, aptitudes personales y reorientar los servicios hacia la prevención y la promoción. Tres estrategias: abogar, capacitar y mediar. La Declaración de Shanghái (2016) la liga con la Agenda 2030: buena gobernanza, ciudades saludables y alfabetización en salud.</p>
+        <div class="vs">
+          <article>
+            <h4>Promoción</h4>
+            <p>Parte de la salud y sus determinantes. Se dirige a toda la población. Busca aumentar el control sobre la propia salud. Actúan muchos sectores y la comunidad.</p>
+          </article>
+          <article>
+            <h4>Prevención</h4>
+            <p>Parte de la enfermedad y sus riesgos. Se dirige a grupos en riesgo o personas enfermas. Busca evitar, detectar o limitar el daño. Actúa sobre todo el sector salud.</p>
+          </article>
+        </div>
+        <p>Leavell y Clark (1965) ordenan la prevención en tres niveles: primaria (evitar que aparezca), secundaria (detectar y tratar a tiempo) y terciaria (limitar secuelas y rehabilitar).</p>
+      </div>
+    </details>
+
+    <details class="topic" id="t43" data-topic>
+      <summary>4.3 Determinantes sociales de la salud</summary>
+      <div class="body">
+        <p>Son las circunstancias en que las personas nacen, crecen, viven, trabajan y envejecen, moldeadas por la distribución del dinero, el poder y los recursos (Comisión de la OMS, 2008). Las diferencias evitables e injustas entre grupos se llaman inequidades en salud.</p>
+        <p>Dahlgren y Whitehead (1991) las organizan en capas, de lo individual a lo estructural. Antes, el Informe Lalonde (1974) había propuesto cuatro campos: biología humana, medio ambiente, estilos de vida y organización de la atención sanitaria.</p>
+        <div class="stack">
+          <div class="layer"><strong>5. Condiciones generales</strong><span>Contexto socioeconómico, cultural y ambiental.</span></div>
+          <div class="layer"><strong>4. Vida y trabajo</strong><span>Educación, empleo, ambiente laboral, vivienda, agua y servicios de salud.</span></div>
+          <div class="layer"><strong>3. Redes</strong><span>Apoyo familiar y cohesión comunitaria.</span></div>
+          <div class="layer"><strong>2. Estilos de vida</strong><span>Alimentación, actividad física, tabaco y alcohol.</span></div>
+          <div class="layer"><strong>1. Individuo</strong><span>Edad, sexo y factores hereditarios.</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t44" data-topic>
+      <summary>4.4 Salud en el trabajo y autocuidado</summary>
+      <div class="body">
+        <p>El Comité Mixto OIT/OMS define la salud en el trabajo como la promoción y el mantenimiento del más alto grado de bienestar físico, mental y social de los trabajadores en todas las ocupaciones. La Declaración de Luxemburgo (1997) combina esfuerzos de empleadores, trabajadores y sociedad.</p>
+        <p>Dorothea Orem (2001) entiende el autocuidado como la actividad aprendida que las personas realizan por sí mismas para mantener su vida, salud y bienestar. Puede ser individual o colectivo. En el trabajo no sustituye la responsabilidad del empleador: la complementa.</p>
+        <div class="note">
+          <strong>Lectura de la sesión.</strong> Parra y colaboradoras (2017), en la Revista Salud Bosque, estudian el autocuidado en una universidad colombiana. Concluyen que es una construcción social y cultural, organizada en valores (respeto, amor, honestidad) y cualidades personales (como la autoestima). La prevención debe partir de la concepción de los propios grupos, no solo de normas impuestas. El reporte pide, en máximo tres cuartillas: planteamiento de la autora, conclusiones, y una reflexión crítica sobre el centro de trabajo propio, el liderazgo, la NOM-035 y el límite de cargar el cuidado solo al trabajador.
+        </div>
+      </div>
+    </details>
+
+    <details class="topic" id="t45" data-topic>
+      <summary>4.5 Desarrollo social, IDH y Agenda 2030</summary>
+      <div class="body">
+        <p>El desarrollo humano es ampliar libertades y oportunidades para vivir la vida que se valora (PNUD, 1990; Sen, 1999). El Índice de Desarrollo Humano combina salud, educación e ingreso. La OCDE, con How’s Life?, suma trabajo, vivienda, relaciones, compromiso cívico, medio ambiente, seguridad y bienestar subjetivo.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>ODS</th><th>Cómo entra en este curso</th></tr></thead>
+            <tbody>
+              <tr><td>3. Salud y bienestar</td><td>Promoción y entornos saludables</td></tr>
+              <tr><td>8. Trabajo decente</td><td>Talento y organizaciones saludables</td></tr>
+              <tr><td>10. Menos desigualdades</td><td>Política social y determinantes</td></tr>
+              <tr><td>16. Instituciones sólidas</td><td>Estado y rendición de cuentas</td></tr>
+              <tr><td>17. Alianzas</td><td>Gobernanza, ONG e innovación social</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Murray, Caulier-Grice y Mulgan (2010) definen la innovación social como nuevas respuestas a necesidades sociales que también crean nuevas relaciones. Ejemplos: municipios saludables, promotores comunitarios y programas de bienestar laboral cocreados con los trabajadores. La presentación de Daniela Cruz lleva el IDH más allá del promedio nacional: medición local, desigualdades ocultas y la relación con el planeta.</p>
+      </div>
+    </details>
+    <div class="apply"><p>En una hidroeléctrica, el autocuidado tiene una forma concreta: un vehículo en buen estado y un conductor descansado son seguridad de toda la central.</p><a href="#r14">Ver la reflexión</a></div>
+  </article>
+
+  <!-- CENTRAL -->
+  <section id="central">
+    <div class="section-head">
+      <h2>Desde la central</h2>
+      <p>Las respuestas de los reportes, escritas desde el puesto de auxiliar administrativo de Servicios Generales en la Central Hidroeléctrica Valentín Gómez Farías, también conocida como Agua Prieta, en Zapopan. 240 MW en dos unidades, en operación desde 1993. CFE es, por la ley publicada el 18 de marzo de 2025, empresa pública del Estado.</p>
+    </div>
+    <div class="cards3" style="margin-bottom:16px">
+      <div class="mini"><h4>El puesto</h4><p>Personal sindicalizado. Apoya al responsable del parque vehicular. Ve a todos los departamentos porque las cuadrillas, la operación y la dirección dependen de los vehículos.</p></div>
+      <div class="mini"><h4>Dos regímenes</h4><p>Confianza en dirección y supervisión. Sindicalizado en mantenimiento, operación, instrumentación y apoyo administrativo. Esa dualidad atraviesa contratación, capacitación, ascenso y participación.</p></div>
+      <div class="mini"><h4>La tesis práctica</h4><p>Cualquier innovación tiene que caber en las reglas de la empresa, el contrato colectivo y las creencias de “la central no se detiene”.</p></div>
+    </div>
+    <div class="filters" id="repFilters">
+      <button class="on" data-filter="all">Todas</button>
+      <button data-filter="u1">Unidad 1</button>
+      <button data-filter="u2">Unidad 2</button>
+      <button data-filter="u3">Unidad 3</button>
+      <button data-filter="u4">Unidad 4</button>
+    </div>
+    <div class="reports" id="reports">
+
+      <details class="rep" id="r1" data-unit="u1" data-topic>
+        <summary><span>1. La perspectiva institucional en Servicios Generales</span><span class="tag">Unidad 1</span></summary>
+        <div class="body">
+          <p>El trabajo no se rige solo por eficiencia. Se rige por reglas que dan legitimidad ante la empresa, la autoridad y la sociedad.</p>
+          <ul>
+            <li><strong>Regulativo:</strong> ley de la CFE, Ley Federal del Trabajo, contrato colectivo y normas de seguridad. En la flota: resguardos, bitácoras, combustible, licencias y comprobación de cada salida.</li>
+            <li><strong>Normativo:</strong> un vehículo oficial no es de quien lo maneja. Es de la institución.</li>
+            <li><strong>Cultural:</strong> “la central no se detiene”, “primero la operación”, y la creencia de que confianza y sindicato son dos mundos.</li>
+          </ul>
+          <p>El isomorfismo también se ve: prácticas que llegan del corporativo, de otras centrales o de la formación común de los técnicos. Una innovación que no encaje en estas reglas no será aceptada.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r2" data-unit="u1" data-topic>
+        <summary><span>2. Capital humano y talento en la central</span><span class="tag">Unidad 1</span></summary>
+        <div class="body">
+          <p>El capital humano está en certificaciones, horas de curso, licencias y años de turbina. El talento está en lo que no cabe en un expediente: quien conoce cada ruta y anticipa una falla, la cuadrilla que sale de madrugada, la coordinación entre turnos. Mucho de ese saber es tácito y vive en el personal con antigüedad.</p>
+          <p>La tensión: en el personal sindicalizado el ascenso depende en buena medida del escalafón; el de confianza se designa. Ninguno de los dos mecanismos mide por sí solo el talento. Si el conocimiento no se documenta, se pierde con cada jubilación.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r3" data-unit="u1" data-topic>
+        <summary><span>3. El ecosistema, visto desde la flota</span><span class="tag">Unidad 1</span></summary>
+        <div class="body">
+          <p>Integrar, organizar y recompensar están muy normados y son poco flexibles. Desarrollar es medio-alto en lo técnico y bajo en lo humano. Retener es alto en estabilidad y menor en bienestar. Monitorear es alto en operación y casi nulo en clima.</p>
+          <p>Servicios Generales participa sobre todo en retener y monitorear: el estado de la flota influye en la seguridad de quien se traslada. Lo menos desarrollado es medir bienestar y competencias no técnicas.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r4" data-unit="u1" data-topic>
+        <summary><span>4. El sindicato y un cambio de combustible</span><span class="tag">Unidad 1</span></summary>
+        <div class="body">
+          <p>El actor más cercano es el sindicato. Protege estabilidad y derechos, y también puede frenar un cambio de funciones porque todo se negocia. Alrededor están las jefaturas de confianza, las áreas corporativas y los talleres externos.</p>
+          <p>Cuando llegó un lineamiento para controlar vehículos y combustible, la carga cayó en los auxiliares. Antes de aplicarlo, la representación sindical pidió aclarar actividades nuevas y capacitación. Hubo periodo de transición, una capacitación breve del proveedor y reportes más completos del taller. El cambio funcionó cuando corporativo, jefatura, sindicato, proveedores y usuarios se coordinaron. Cuando alguien quedó fuera, hubo retrasos.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r5" data-unit="u1" data-topic>
+        <summary><span>5. Código abierto del conocimiento operativo</span><span class="tag">Unidad 1</span></summary>
+        <div class="body">
+          <p>Propuesta: un repositorio compartido de procedimientos, rutas, fallas frecuentes y buenas prácticas del parque vehicular, que cualquier trabajador pueda consultar y mejorar.</p>
+          <ul>
+            <li><strong>Impacto:</strong> personal más seguro y autónomo; el saber no se pierde con las jubilaciones.</li>
+            <li><strong>Resultados:</strong> menos incidentes y fallas repetidas; relevos que aprenden más rápido.</li>
+            <li><strong>Productos:</strong> el repositorio y sesiones breves entre personal con experiencia y personal nuevo.</li>
+            <li><strong>Supuesto clave:</strong> dirección y sindicato lo respaldan, y se reconoce a quien aporta.</li>
+          </ul>
+          <p>Empodera en los tres niveles: la persona se reconoce autora, la organización abre un canal formal al personal sindicalizado, y la central construye un bien común que no pertenece a un puesto.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r6" data-unit="u2" data-topic>
+        <summary><span>6. Gobernabilidad desde una empresa pública</span><span class="tag u2">Unidad 2</span></summary>
+        <div class="body">
+          <p>Al dejar de ser empresa productiva para ser empresa pública del Estado, el fin ya no es solo la rentabilidad. Eso abre voz a la ciudadanía. Una hidroeléctrica también incide en el agua y en las comunidades del entorno.</p>
+          <p>Condiciones normativas: transparencia de la operación, consulta con comunidades vecinas, participación del personal en la mejora y protección a quien reporta irregularidades. Condiciones institucionales: un enlace de vinculación en la central, datos de seguridad y medio ambiente, comités mixtos empresa-sindicato-comunidad y servidores públicos formados para cocrear.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r7" data-unit="u2" data-topic>
+        <summary><span>7. Reformular la política de vehículos oficiales</span><span class="tag u2">Unidad 2</span></summary>
+        <div class="body">
+          <p>Hoy la política se diseña desde el control: evitar mal uso y comprobar combustible. Reformulada, buscaría también seguridad vial, bienestar del conductor, eficiencia ambiental y apoyo logístico en emergencias locales.</p>
+          <p>Habría que diagnosticar con datos de uso e incidentes, cocrear con quien maneja, cuidar jornadas y descanso, adaptar rutas al territorio, pilotear en un departamento y evaluar menos incidentes, menor consumo y mejor tiempo de respuesta.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r8" data-unit="u2" data-topic>
+        <summary><span>8. Vigilancia en tres niveles</span><span class="tag u2">Unidad 2</span></summary>
+        <div class="body">
+          <p>La energía es servicio público y las hidroeléctricas también regulan agua, riego y abasto. La vigilancia ciudadana es legítima si tiene información, canal de respuesta y consecuencias.</p>
+          <ul>
+            <li><strong>Comunidad:</strong> comité de seguimiento, al modo de la contraloría social, sobre vinculación, seguridad de la presa y apoyos.</li>
+            <li><strong>Transparencia:</strong> indicadores públicos de seguridad, medio ambiente y compras.</li>
+            <li><strong>Control interno:</strong> comisiones mixtas y testigos en seguridad y flota.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="rep" id="r9" data-unit="u2" data-topic>
+        <summary><span>9. Del cumplimiento al valor público</span><span class="tag u2">Unidad 2</span></summary>
+        <div class="body">
+          <p>El trabajo administrativo de una empresa pública es función pública. El éxito del parque vehicular no es que “los papeles estén completos”. Es que los vehículos estén disponibles y seguros, que el combustible se use con transparencia y que el personal llegue y regrese sano.</p>
+          <p>Eso pide rendición de cuentas sobre bienes públicos, profesionalizar al personal administrativo, tratar a cada departamento como usuario y dejar que quien ejecuta el proceso lo mejore.</p>
+          <p>La lectura de Lau Li coincide en otro nivel de gobierno: imagen pública asociada a tarifas y cortes, compras lentas, dependencia de lineamientos, una central de 1993 y una flota que envejece, inercias de “así se ha hecho siempre” y jubilaciones que se llevan saber tácito. Modernizar no es solo digitalizar.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r10" data-unit="u3" data-topic>
+        <summary><span>10. Incluir sin invadir derechos</span><span class="tag u3">Unidad 3</span></summary>
+        <div class="body">
+          <p>La posibilidad de participar existe, canalizada por la estructura dual. En la escala de Likert, la central está entre un sistema autoritario benevolente y uno consultivo: se pide opinión en lo técnico y en seguridad; las decisiones de gestión se toman arriba.</p>
+          <p>En Servicios Generales caben mesas de mejora con usuarios de la flota, un reporte de condiciones inseguras con respuesta obligatoria, análisis de incidentes sin buscar culpables y reconocimiento de las propuestas que se implementan. La condición es la confianza: participar no debe verse como invadir funciones ni como renunciar a derechos contractuales.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r11" data-unit="u3" data-topic>
+        <summary><span>11. Dos jefaturas, dos climas</span><span class="tag u3">Unidad 3</span></summary>
+        <div class="body">
+          <p>El jefe inmediato traduce la política en el día: prioridades, cargas, salidas de vehículos y tono del trato. Se nota en estructura, apoyo, recompensa y manejo del conflicto entre departamentos.</p>
+          <p>Con una jefatura, la relación era de revisión de bitácoras. Cuando dos áreas pedían vehículo a la vez, la decisión quedaba sin respaldo. Había cumplimiento, no iniciativa. Con otra, la semana empezaba revisando el programa de mantenimiento, las decisiones difíciles se tomaban arriba y el trabajo se reconocía en público. Ahí surgió programar el servicio preventivo en las semanas de menor demanda. El liderazgo es el factor que más cambia las condiciones del puesto.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r12" data-unit="u3" data-topic>
+        <summary><span>12. La cultura que no está en el reglamento</span><span class="tag u3">Unidad 3</span></summary>
+        <div class="body">
+          <ul>
+            <li><strong>Artefactos:</strong> uniforme, equipo de protección, señalización, bitácoras, lenguaje técnico, vehículos con logotipo.</li>
+            <li><strong>Valores declarados:</strong> seguridad, servicio, continuidad del suministro, ética en el uso de recursos públicos.</li>
+            <li><strong>Supuestos:</strong> “la operación es primero”, “la antigüedad da autoridad”, “confianza y sindicato son dos mundos”, “lo administrativo es secundario”.</li>
+          </ul>
+          <p>Predomina una cultura de jerarquía, con rasgos de clan en los equipos y poca adhocracia. Revisarla toca identidades. Se gestiona con respaldo de la superintendencia, al sindicato desde el inicio, un diagnóstico como el OCAI, líderes que modelen y un horizonte de mediano plazo.</p>
+        </div>
+      </details>
+
+      <details class="rep" id="r13" data-unit="u3" data-topic>
+        <summary><span>13. Digitalizar la flota con impacto social</span><span class="tag u3">Unidad 3</span></summary>
+        <div class="body">
+          <p>Un cambio concreto: solicitudes, bitácoras, mantenimiento y combustible en una sola herramienta. Siguiendo a Kotter: mostrar con datos el costo de las fallas, armar una coalición con jefatura, sindicato y usuarios, comunicar en todos los turnos, eliminar el doble registro en papel, lograr en el primer mes menos solicitudes extraviadas y anclar el registro transparente como “la forma de hacer las cosas”.</p>
+          <p>Para que sea innovación social debe medir seguridad y bienestar, no solo eficiencia; reducir consumo, en coherencia con la energía limpia; abrir transparencia sobre bienes públicos; y poder replicarse en otras centrales.</p>
+          <div class="scroll">
+            <table>
+              <caption style="text-align:left;color:var(--muted);font-size:.85rem;padding-bottom:6px">Cultura y conducta, aplicadas a la central</caption>
+              <thead><tr><th>Elemento</th><th>En la cultura</th><th>En la conducta</th></tr></thead>
+              <tbody>
+                <tr><td>Seguridad</td><td>Valor central, visible en el equipo</td><td>Uso real del equipo y reporte de riesgos</td></tr>
+                <tr><td>Servicio público</td><td>Orgullo de mantener la luz</td><td>Emergencias fuera de horario</td></tr>
+                <tr><td>Jerarquía</td><td>Las decisiones se toman arriba</td><td>Poca iniciativa sin autorización</td></tr>
+                <tr><td>Dualidad</td><td>Lealtades distintas</td><td>Negociación constante</td></tr>
+                <tr><td>Antigüedad</td><td>Respeto al veterano</td><td>El personal nuevo consulta antes al experimentado que al manual</td></tr>
+                <tr><td>Lo administrativo</td><td>Apoyo secundario</td><td>Menor reconocimiento</td></tr>
+                <tr><td>Bienes públicos</td><td>Honestidad declarada</td><td>Bitácoras y resguardos</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <details class="rep" id="r14" data-unit="u4" data-topic>
+        <summary><span>Autocuidado: cultural, y no solo individual</span><span class="tag u4">Unidad 4</span></summary>
+        <div class="body">
+          <p>El planteamiento de Parra es pertinente donde conviven riesgos eléctricos, mecánicos, químicos y viales. Cada grupo entiende el cuidado a su manera: el mantenimiento lo asocia al equipo y a los bloqueos; la operación, al descanso y a la alerta; la supervisión casi no lo reconoce como necesidad propia; Servicios Generales lo vive en carretera, fatiga y estado del vehículo.</p>
+          <p>Aplicarlo sería diseñar la seguridad vial con el lenguaje y los valores de conductores y usuarios, no solo recordar reglas. La crítica: una persona no puede autocuidarse si el vehículo no tiene mantenimiento, si la jornada es excesiva o si el clima es hostil. El cuidado es individual y organizacional. La NOM-035 recuerda que los factores psicosociales son obligación del centro de trabajo. El cuidado mutuo —alertarse entre compañeros, sin importar el régimen— acerca a la central al modelo de organización saludable.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- SEMINARIO -->
+  <section id="seminario">
+    <div class="section-head">
+      <h2>El seminario</h2>
+      <p>Ocho presentaciones que amplían las unidades. Cada una se resume aquí con sus ideas propias, y se acredita a quien la expuso. Forman parte del mismo argumento: participación real, talento, dinero con consecuencias, gobierno de las ONG, salud ocupacional, desarrollo humano, saberes diversos y teoría del cambio.</p>
+    </div>
+    <p class="count" id="semCount"></p>
+    <div class="sem-grid" id="semGrid">
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Participación</div>
+        <h3>Democracia industrial</h3>
+        <p class="who">José Elier Jáuregui Moreno</p>
+        <div class="body">
+          <p>Es el arreglo por el cual las personas trabajadoras influyen, de forma directa o por representantes, en las decisiones de la organización donde laboran. Sidney y Beatrice Webb (1897) la pensaron como negociación colectiva. Carole Pateman (1970) la vio como educación democrática. Robert Dahl (1985) preguntó por qué la democracia valdría para el Estado y no para la empresa.</p>
+          <p>Pateman distingue control jerárquico, pseudoparticipación, participación parcial y participación plena. La clave es quién conserva la última palabra. La escalera de Sherry Arnstein (1969), leída en el trabajo, va de la manipulación a la autogestión.</p>
+          <div class="ladder">
+            <div class="rung"><i>8</i><span>Autogestión: la plantilla posee y gobierna.</span></div>
+            <div class="rung"><i>7</i><span>Poder delegado: veto en materias definidas.</span></div>
+            <div class="rung"><i>6</i><span>Cogestión paritaria y comisiones mixtas.</span></div>
+            <div class="rung"><i>5</i><span>Comités con voz y sin voto.</span></div>
+            <div class="rung"><i>4</i><span>Consulta: encuestas y foros.</span></div>
+            <div class="rung"><i>3</i><span>Solo información.</span></div>
+            <div class="rung"><i>2</i><span>Terapia: se ajusta a la persona, no al trabajo.</span></div>
+            <div class="rung"><i>1</i><span>Participación de fachada.</span></div>
+          </div>
+          <p>En México el marco ya existe: artículo 123, comisiones mixtas de la Ley Federal del Trabajo, reparto de utilidades y la reforma de 2019 sobre voto libre y secreto para dirigencias y contratos colectivos. La OIT aporta libertad sindical (convenios 87 y 98) y protección de representantes (convenio 135).</p>
+          <p>Robert Karasek (1979) mostró que altas demandas con poca latitud de decisión se asocian con tensión mental. La NOM-035 reconoce la falta de control como factor de riesgo. Colquitt y colegas ligan la justicia procedimental —incluida la voz— con satisfacción y compromiso. Wagner (1994) encontró efectos reales, aunque modestos, de la participación sobre desempeño.</p>
+          <p>El riesgo es la participación simulada, incluidos los contratos de protección, y la gestión algorítmica que restringe, califica y recompensa (Kellogg, Valentine y Christin, 2020). La Ley Federal del Trabajo ya exige, en plataformas, política de gestión algorítmica y vías de revisión.</p>
+          <p>El bienestar psicológico de Ryff se constituye en el trabajo mediante el modelo de entornos saludables de la OMS: entorno físico, psicosocial, recursos personales y comunidad. El psicólogo organizacional evalúa, forma, cuida y diseña el cambio; el diagnóstico clínico no le corresponde. El burnout (CIE-11) es un fenómeno ocupacional, no una enfermedad: agotamiento, cinismo y menor eficacia. La organización previene, identifica y canaliza.</p>
+          <p>Richard Beckhard (1969) incluyó la salud organizacional en la definición misma del desarrollo organizacional. El modelo de Burke y Litwin coloca el bienestar en el clima, sostenido por estrategia, liderazgo y cultura. Se vuelve estratégico cuando entra al sistema de gestión: política, ISO 45001 con la guía ISO 45003 sobre riesgos psicosociales, intervención y indicadores.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Talento</div>
+        <h3>Gestión estratégica del talento</h3>
+        <p class="who">Principios trabajados a partir del Dr. Jorge Alfredo Jiménez Torres</p>
+        <div class="body">
+          <p>La frase de partida es directa: las organizaciones son las personas que las integran. El reto directivo es doble: cómo identificar a quien tiene talento y qué dificultad hay para encontrar exactamente el que la organización necesita.</p>
+          <p>Tres ejes ordenan la gestión. La <strong>postura conceptual</strong> es cómo la empresa define al talento. El <strong>contexto</strong> son las capacidades que pide el sector, la región o el país. La <strong>claridad de metas</strong> es el alineamiento de las personas con objetivos comunicados y con un modelo de competencias.</p>
+          <div class="vs">
+            <article><h4>Mirar afuera</h4><p>Atraer y retener. Buscar en el mercado la competencia que falta.</p></article>
+            <article><h4>Mirar adentro</h4><p>Desarrollar y comprometer. Trabajar con el personal actual para generar permanencia.</p></article>
+          </div>
+          <p>La ecuación propuesta: rasgos innatos, más habilidades adquiridas, más un contexto favorable, producen resultados observables. El talento es intangible, pero se ve en la conducta. No es universal: necesita el entorno adecuado para manifestarse.</p>
+          <p>Se activa procesando información. Si la persona recibe información útil y a tiempo, la relaciona con sus metas y ejecuta mejor el día a día. El propósito es doble: productividad para la organización y conformidad —satisfacción real— para quien trabaja.</p>
+          <p>La capacitación es el catalizador, en tres pasos: conocimientos básicos, competencias específicas y personal listo para roles de mayor impacto. Checa (2018) describe siete fuerzas alrededor de recursos humanos: cultura, formación, capacidad, incentivos y salud, entorno social, ambiente laboral y proyección profesional. Cada una tiene un indicador: clima y compromiso, cursos y certificaciones, desempeño, ausentismo, ascensos internos, nivel educativo del entorno y satisfacción con prestaciones.</p>
+          <p>El mapa de grupos de interés incluye propietarios, sindicatos, proveedores, acreedores, inversores, medios, gobierno y organizaciones no lucrativas. La cadena cierra así: definir el talento, activarlo con información y formación, sostenerlo en la cultura y medirlo para producir valor conjunto.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Dinero</div>
+        <h3>Finanzas éticas y fondos de impacto</h3>
+        <p class="who">Sesión práctica: decidir dónde se pone el dinero</p>
+        <div class="body">
+          <p>La sesión no empieza con una definición. Empieza con un reto: hay que elegir. Se presentan cuatro proyectos —agua para todos, energía solar de barrio, salud mental de jóvenes y regeneración agropecuaria— y después aparecen cartas de dilema ético que obligan a preguntar si la inversión se mantiene.</p>
+          <p>Ese ejercicio hace visible una distinción. Las <strong>finanzas éticas</strong> orientan la decisión: qué se está dispuesto a financiar y con qué consecuencias. Se apoyan en los Principios de Banca Responsable y en las Finanzas de Impacto Positivo de UNEP FI. La <strong>inversión de impacto</strong>, según la Global Impact Investing Network, es la que se hace con la intención de generar un impacto social o ambiental positivo y medible, junto con un retorno financiero. La ética orienta; el impacto tiene que poder demostrarse.</p>
+          <p>La cadena que cierra la sesión une innovación social y capital: problema, solución, validación, capital, decisión ética, medición e impacto sostenible. Tres advertencias quedan como criterio: no todo lo rentable genera bienestar; no todo lo socialmente valioso es financieramente sostenible; y no toda promesa de impacto es impacto demostrado.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Tercer sector</div>
+        <h3>Gobernanza en las ONG</h3>
+        <p class="who">Martha Patricia Díaz Betancourt</p>
+        <div class="body">
+          <p>Para la ONU, una ONG es un grupo de ciudadanía voluntaria, sin fines de lucro, organizado a nivel local, nacional o internacional. La gobernanza es el sistema de reglas, órganos y procesos con el que la organización define su rumbo, decide y se supervisa. Separa quién gobierna de quién administra.</p>
+          <p>El modelo general tiene tres niveles. La asamblea delibera. La junta o el consejo supervisa. El secretariado o la dirección ejecutiva opera. Seis principios lo sostienen: misión clara y pública, separación entre gobierno y gestión, órgano de gobierno independiente, rendición de cuentas, transparencia financiera, y ética con cumplimiento legal.</p>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Organización</th><th>Delibera</th><th>Supervisa</th><th>Ejecuta</th></tr></thead>
+              <tbody>
+                <tr><td>Oxfam</td><td>Asamblea Global, cada 2 años</td><td>Junta Internacional</td><td>Secretariado en Nairobi</td></tr>
+                <tr><td>Amnistía Internacional</td><td>Asamblea Global anual</td><td>Junta de 9 miembros</td><td>Secretariado Internacional</td></tr>
+                <tr><td>Greenpeace</td><td>Consejo o asamblea anual</td><td>Consejo de supervisión, sin remuneración</td><td>Dirección ejecutiva</td></tr>
+                <tr><td>CICR</td><td>Asamblea de miembros cooptados</td><td>Consejo de la Asamblea</td><td>Dirección</td></tr>
+                <tr><td>Médicos Sin Fronteras</td><td>Asamblea General Internacional</td><td>Junta; dos tercios con formación médica</td><td>Centros operativos</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>La norma ISO 37000:2021 ofrece una guía global: la gobernanza es el sistema humano por el cual una organización es dirigida, supervisada y rinde cuentas para lograr su propósito. El propósito queda al centro, por encima del lucro. Alrededor hay principios de valor, estrategia, supervisión y rendición de cuentas, y principios que los facilitan: liderazgo ético, gestión de riesgos y decisiones con datos.</p>
+          <p>Tres ideas para llevarse. La separación entre quien decide y quien ejecuta es la base de la rendición de cuentas. Las ONG grandes comparten el esquema de tres niveles, adaptado a su membresía. Buena gobernanza no es burocracia: es lo que sostiene la confianza de donantes y de beneficiarios.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Trabajo</div>
+        <h3>La salud ocupacional fortalece a la organización</h3>
+        <p class="who">Samuel Alejandro Sandoval Rodríguez</p>
+        <div class="body">
+          <p>La salud ocupacional es el conjunto de acciones que protegen y mejoran la salud física, mental y emocional en el lugar de trabajo. Su objetivo es que la actividad ocurra en un ambiente seguro, evitando accidentes, enfermedades y daño al bienestar. Cuidar no es reaccionar después del daño: es proteger, prevenir y promover.</p>
+          <p>Cuando las condiciones mejoran, la organización también funciona mejor: hay menos interrupciones, más compromiso y mejor calidad. Los riesgos aparecen en cuatro lugares. Físicos: ruido, luz, temperatura y postura. Psicosociales: estrés, jornada, conflicto y acoso. De seguridad: caídas, maquinaria y falta de protección. Organizativos: comunicación pobre y tareas poco claras.</p>
+          <p>Ignorar un riesgo escala de una molestia a una pérdida de personas, de equipos y de resultados. La prevención cotidiana es concreta: revisar el lugar, orden y ventilación, capacitar y dar equipo, repartir cargas con descansos, y practicar respeto y escucha. Reportar un riesgo es una contribución, no una queja.</p>
+          <p>La responsabilidad es compartida. La dirección asigna recursos. Quien trabaja usa la protección e informa. Toda la organización mantiene el respeto. El cierre vuelve al modelo HERO: recursos y prácticas sanas, personas con bienestar y confianza, y resultados de desempeño, calidad y responsabilidad con el entorno. Trabajar bien también es hacerlo en condiciones que cuiden la salud y la dignidad.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Medición</div>
+        <h3>Más allá del dinero: el IDH</h3>
+        <p class="who">Daniela Estephania Cruz Ramos</p>
+        <div class="body">
+          <p>El tamaño de la economía no cuenta toda la historia. Un PIB grande no garantiza que las personas vivan bien. El desarrollo humano pone a las personas en el centro: expandir opciones, aumentar libertades, fomentar capacidades y vivir con dignidad.</p>
+          <p>El Índice de Desarrollo Humano resume tres logros: una vida larga y saludable (esperanza de vida), acceso al conocimiento (años promedio de escolaridad y años esperados) y un nivel de vida digno (ingreso nacional bruto por persona, en logaritmo, porque el dinero extra importa menos a medida que el ingreso sube). Esos índices se combinan con una media geométrica, entre 0 y 1, para que una dimensión no compense del todo el fracaso de otra.</p>
+          <div class="cards2">
+            <div class="mini"><h4>Cómo se lee</h4><p>Bajo, menor de 0.550. Medio, hasta 0.699. Alto, hasta 0.799. Muy alto, de 0.800 en adelante. Comparar sirve para mostrar que dos países con el mismo ingreso pueden tener desarrollos humanos distintos.</p></div>
+            <div class="mini"><h4>En México</h4><p>El PNUD calcula el IDH municipal para aterrizar la Agenda 2030. La Plataforma de Análisis para el Desarrollo permite mapearlo. El promedio nacional esconde rezagos: existen el IDH de las juventudes y un índice de capacidades de los municipios.</p></div>
+          </div>
+          <p>El IDH tradicional no ve las desigualdades internas, la pobreza multidimensional, la seguridad humana ni el daño ambiental. La presentación sitúa el Informe de Desarrollo Humano de 2026 en el Antropoceno: el progreso histórico en salud, educación e ingreso ha costado degradación del planeta. Propone dos métricas nuevas. El índice de peligros climáticos (MOCHI) mediría exposición y vulnerabilidad ante choques climáticos. El índice de relación con la naturaleza (NRI) miraría protección, prosperidad accesible y uso cuidadoso. La idea no es detener el desarrollo por miedo al colapso, sino reorientar economía, política e instituciones para que el bienestar humano y la naturaleza se nutran mutuamente.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Inclusión</div>
+        <h3>Diversidad epistémica e inclusión real</h3>
+        <p class="who">Carlos Omar Ramírez Oceguera</p>
+        <div class="body">
+          <p>Diversidad epistémica es la presencia de distintas formas de conocer, interpretar y resolver problemas dentro de una organización. No basta con tener perfiles diversos. Hace falta reconocer saberes distintos como igualmente válidos. Ante un cambio en la atención, la dirección aporta estrategia, el equipo operativo aporta el conocimiento del día y quien usa el servicio aporta experiencias que no aparecen en los indicadores.</p>
+          <div class="vs">
+            <article><h4>Conocimiento explícito</h4><p>Lo que se puede escribir: documentos, datos, instrucciones.</p></article>
+            <article><h4>Conocimiento tácito</h4><p>Lo que se sabe hacer o reconocer y resulta difícil explicar por completo.</p></article>
+          </div>
+          <p>En una organización conviven el saber académico, el práctico de años de oficio, el contextual del territorio y las redes, y el de quien recibe el servicio junto con la memoria de decisiones pasadas.</p>
+          <p>La inclusión real significa que esas personas no solo están presentes: tienen condiciones para participar, ser escuchadas e influir. La diversidad pregunta quién está y qué sabe. La inclusión pregunta quién puede aportar, cuestionar y decidir. La prueba es simple: ¿la participación puede cambiar una decisión que ya parecía tomada?</p>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Inclusión simbólica</th><th>Inclusión real</th></tr></thead>
+              <tbody>
+                <tr><td>Estar en la reunión</td><td>Que la propuesta se considere antes de decidir</td></tr>
+                <tr><td>Opinar cuando todo está decidido</td><td>Intervenir cuando aún hay alternativas</td></tr>
+                <tr><td>Invitar sin medios para preparar</td><td>Dar tiempo, información y accesibilidad</td></tr>
+                <tr><td>Aparecer en la foto</td><td>Acceder a responsabilidades</td></tr>
+                <tr><td>Poder hablar</td><td>Poder discrepar sin sanción</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>El paso práctico tiene cinco movimientos: mapear los saberes que quedan fuera, abrir la definición del problema cuando todavía se puede discutir qué resolver y para quién, dar condiciones materiales para aportar, deliberar sin que la jerarquía sea el único criterio de atención, y registrar qué pasó con cada aportación. La trazabilidad demuestra si participar tuvo consecuencias.</p>
+        </div>
+      </article>
+
+      <article class="sem" data-topic>
+        <div class="eyebrow">Planeación</div>
+        <h3>Teoría del cambio, en la práctica</h3>
+        <p class="who">Andrea Aguilar</p>
+        <div class="body">
+          <p>Es una metodología estratégica que describe la cadena causal por la cual las acciones de un proyecto producirán un impacto de largo plazo. Se construye en diálogo con las personas y organizaciones involucradas. Explica por qué el proyecto va a lograr lo que promete: es su hipótesis de impacto.</p>
+          <p>Los componentes, siguiendo a Cassetti y Paredes-Carbonell (2020), son el resultado final, los resultados intermedios, las acciones, los supuestos y el contexto con sus actores. Se planea hacia atrás: primero el impacto, luego lo que debe cambiar antes, después el producto que el proyecto entrega, luego las actividades y, en todo momento, los supuestos y las condiciones que tienen que existir antes de empezar.</p>
+          <div class="note">
+            <strong>Ejemplo de la presentación.</strong> Un centro de asistencia busca que adolescentes egresen con trayectorias educativas sólidas. Antes tienen que bajar el rezago, permanecer en la escuela y contar con mentores. Las acciones son tutorías, acompañamiento e identificación de intereses. El supuesto es que el acompañamiento sostenido aumenta el interés por aprender y facilita la vida independiente.
+          </div>
+          <p>El marco lógico y la teoría del cambio se complementan. El primero es una matriz de objetivos e indicadores, más lineal, útil para la operación y la rendición de cuentas. La segunda es dialógica, hace visibles los supuestos y se adapta mejor a contextos complejos.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="glosario">
+    <div class="section-head">
+      <h2>Glosario</h2>
+      <p>Los conceptos que cruzan las cuatro unidades. La búsqueda de arriba también filtra esta lista.</p>
+    </div>
+    <p class="count" id="gloCount"></p>
+    <div class="glossary" id="glossary">
+      <article class="term" data-topic><strong>Autocuidado</strong><em>Unidad 4</em><p>Acciones aprendidas para mantener la vida, la salud y el bienestar. En el trabajo complementan, no sustituyen, el deber de la organización.</p></article>
+      <article class="term" data-topic><strong>Capital humano</strong><em>Unidad 1</em><p>Conocimientos y capacidades vistos como inversión que eleva la productividad.</p></article>
+      <article class="term" data-topic><strong>Clima organizacional</strong><em>Unidad 3</em><p>Percepción compartida del ambiente de trabajo. Cambia más rápido que la cultura y depende mucho del liderazgo.</p></article>
+      <article class="term" data-topic><strong>Comportamiento organizacional</strong><em>Unidad 3</em><p>Estudio de la conducta de individuos y grupos para mejorar la eficacia de la organización.</p></article>
+      <article class="term" data-topic><strong>Contraloría social</strong><em>Unidad 2</em><p>Vigilancia de las personas beneficiarias sobre metas y recursos de los programas sociales.</p></article>
+      <article class="term" data-topic><strong>Cultura organizacional</strong><em>Unidad 3</em><p>Supuestos, valores y artefactos compartidos que orientan la conducta.</p></article>
+      <article class="term" data-topic><strong>Democracia industrial</strong><em>Seminario</em><p>Arreglos para que quien trabaja influya en las decisiones de su organización.</p></article>
+      <article class="term" data-topic><strong>Determinantes sociales</strong><em>Unidad 4</em><p>Condiciones en que las personas nacen, crecen, viven, trabajan y envejecen.</p></article>
+      <article class="term" data-topic><strong>Diversidad epistémica</strong><em>Seminario</em><p>Distintas formas de conocer, igualmente válidas, dentro de una organización.</p></article>
+      <article class="term" data-topic><strong>Empoderamiento</strong><em>Unidad 1</em><p>Proceso por el que personas y grupos ganan control sobre lo que les afecta.</p></article>
+      <article class="term" data-topic><strong>Gobernabilidad</strong><em>Unidad 2</em><p>Capacidad del gobierno para responder con eficacia y legitimidad.</p></article>
+      <article class="term" data-topic><strong>Gobernanza</strong><em>Unidad 2</em><p>Gobierno en red con empresas, sociedad civil y ciudadanía. En una ONG, el sistema que separa dirección y operación.</p></article>
+      <article class="term" data-topic><strong>Inclusión real</strong><em>Seminario</em><p>Condiciones para que participar pueda cambiar una decisión.</p></article>
+      <article class="term" data-topic><strong>Índice de Desarrollo Humano</strong><em>Unidad 4</em><p>Medida de salud, educación e ingreso. Un promedio que debe leerse también en el territorio.</p></article>
+      <article class="term" data-topic><strong>Innovación social</strong><em>Todas</em><p>Nuevas respuestas a necesidades sociales que crean nuevas relaciones y colaboraciones.</p></article>
+      <article class="term" data-topic><strong>Inversión de impacto</strong><em>Seminario</em><p>Capital con intención de impacto social o ambiental medible y retorno financiero.</p></article>
+      <article class="term" data-topic><strong>Isomorfismo</strong><em>Unidad 1</em><p>Tendencia de las organizaciones de un mismo campo a parecerse.</p></article>
+      <article class="term" data-topic><strong>Organización saludable</strong><em>Unidad 3</em><p>La que mejora de forma sistemática la salud de sus personas y la suya propia. Modelo HERO.</p></article>
+      <article class="term" data-topic><strong>Política social</strong><em>Unidad 2</em><p>Acción del Estado para garantizar bienestar y derechos sociales.</p></article>
+      <article class="term" data-topic><strong>Promoción de la salud</strong><em>Unidad 4</em><p>Dar a las personas los medios para controlar y mejorar su salud.</p></article>
+      <article class="term" data-topic><strong>Rendición de cuentas</strong><em>Unidad 2</em><p>Informar, justificar y responder con consecuencias.</p></article>
+      <article class="term" data-topic><strong>Talento humano</strong><em>Unidad 1</em><p>Personas como socias: competencias, actitud y compromiso en un contexto.</p></article>
+      <article class="term" data-topic><strong>Teoría del cambio</strong><em>Unidad 1</em><p>Ruta explícita de insumos a impacto, con sus supuestos.</p></article>
+      <article class="term" data-topic><strong>Valor público</strong><em>Unidad 2</em><p>Resultados que la ciudadanía valora y que justifican la acción del gobierno.</p></article>
+    </div>
+    <p class="empty" id="empty">Ningún tema coincide con esa búsqueda.</p>
+  </section>
+
+  <section id="referencias" class="refs">
+    <div class="section-head">
+      <h2>Fuentes</h2>
+      <p>Las referencias del documento base, en APA 7, y las lecturas de sesión. Las presentaciones añaden autores que aparecen citados en cada ficha del seminario.</p>
+    </div>
+    <details open>
+      <summary>Lecturas de las sesiones</summary>
+      <ul>
+        <li>Parra, L., Hernández, M. R., Acosta, M., Torres, T. M., Aguilera, M. A. y Aldrete, M. G. (2017). Abordaje cualitativo del autocuidado en salud y seguridad laboral en una universidad colombiana, 2015-2016. <em>Revista Salud Bosque, 7</em>(2), 7–18. https://doi.org/10.18270/rsb.v7i2.2187</li>
+        <li>Yunching Lau Li, A. (2022). Modernización de la gestión pública para democratizar el estado. <em>Ciencia Latina, 6</em>(4), 2601–2623. https://doi.org/10.37811/cl_rcm.v6i4.2783</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Libros y artículos del marco</summary>
+      <ul>
+        <li>Aguilar Villanueva, L. F. (2006). <em>Gobernanza y gestión pública</em>. Fondo de Cultura Económica.</li>
+        <li>Bass, B. M. (1985). <em>Leadership and performance beyond expectations</em>. Free Press.</li>
+        <li>Becker, G. S. (1964). <em>Human capital</em>. National Bureau of Economic Research.</li>
+        <li>Benkler, Y. (2006). <em>The wealth of networks</em>. Yale University Press.</li>
+        <li>Camou, A. (2001). <em>Los desafíos de la gobernabilidad</em>. FLACSO; IIS-UNAM; Plaza y Valdés.</li>
+        <li>Cameron, K. S. y Quinn, R. E. (2011). <em>Diagnosing and changing organizational culture</em> (3.ª ed.). Jossey-Bass.</li>
+        <li>Chesbrough, H. W. (2003). <em>Open innovation</em>. Harvard Business School Press.</li>
+        <li>Chiavenato, I. (2009). <em>Gestión del talento humano</em> (3.ª ed.). McGraw-Hill.</li>
+        <li>Dahlgren, G. y Whitehead, M. (1991). <em>Policies and strategies to promote social equity in health</em>. Institute for Futures Studies.</li>
+        <li>Denhardt, R. B. y Denhardt, J. V. (2000). The new public service. <em>Public Administration Review, 60</em>(6), 549–559.</li>
+        <li>Diener, E. (1984). Subjective well-being. <em>Psychological Bulletin, 95</em>(3), 542–575.</li>
+        <li>DiMaggio, P. J. y Powell, W. W. (1983). The iron cage revisited. <em>American Sociological Review, 48</em>(2), 147–160.</li>
+        <li>Greenleaf, R. K. (1977). <em>Servant leadership</em>. Paulist Press.</li>
+        <li>Hersey, P. y Blanchard, K. H. (1969). Life cycle theory of leadership. <em>Training and Development Journal, 23</em>(5), 26–34.</li>
+        <li>Hood, C. (1991). A public management for all seasons? <em>Public Administration, 69</em>(1), 3–19.</li>
+        <li>Kotter, J. P. (1996). <em>Leading change</em>. Harvard Business School Press.</li>
+        <li>Lalonde, M. (1974). <em>A new perspective on the health of Canadians</em>. Government of Canada.</li>
+        <li>Leavell, H. R. y Clark, E. G. (1965). <em>Preventive medicine for the doctor in his community</em> (3.ª ed.). McGraw-Hill.</li>
+        <li>Lewin, K. (1951). <em>Field theory in social science</em>. Harper & Row.</li>
+        <li>Likert, R. (1967). <em>The human organization</em>. McGraw-Hill.</li>
+        <li>Litwin, G. H. y Stringer, R. A. (1968). <em>Motivation and organizational climate</em>. Harvard University Press.</li>
+        <li>Moore, M. H. (1995). <em>Creating public value</em>. Harvard University Press.</li>
+        <li>Murray, R., Caulier-Grice, J. y Mulgan, G. (2010). <em>The open book of social innovation</em>. NESTA; The Young Foundation.</li>
+        <li>North, D. C. (1990). <em>Institutions, institutional change and economic performance</em>. Cambridge University Press.</li>
+        <li>O’Donnell, G. (1998). Horizontal accountability in new democracies. <em>Journal of Democracy, 9</em>(3), 112–126.</li>
+        <li>Orem, D. E. (2001). <em>Nursing: Concepts of practice</em> (6.ª ed.). Mosby.</li>
+        <li>Osborne, D. y Gaebler, T. (1992). <em>Reinventing government</em>. Addison-Wesley.</li>
+        <li>Porter, M. E. y Kramer, M. R. (2011). Creating shared value. <em>Harvard Business Review, 89</em>(1–2), 62–77.</li>
+        <li>Rappaport, J. (1987). Terms of empowerment/exemplars of prevention. <em>American Journal of Community Psychology, 15</em>(2), 121–148.</li>
+        <li>Raymond, E. S. (1999). <em>The cathedral and the bazaar</em>. O’Reilly.</li>
+        <li>Robbins, S. P. y Judge, T. A. (2017). <em>Comportamiento organizacional</em> (17.ª ed.). Pearson.</li>
+        <li>Ryff, C. D. (1989). Happiness is everything, or is it? <em>Journal of Personality and Social Psychology, 57</em>(6), 1069–1081.</li>
+        <li>Salamon, L. M. y Anheier, H. K. (1997). <em>Defining the nonprofit sector</em>. Manchester University Press.</li>
+        <li>Salanova, M., Llorens, S., Cifre, E. y Martínez, I. M. (2012). We need a hero! <em>Group & Organization Management, 37</em>(6), 785–822.</li>
+        <li>Schedler, A. (2004). <em>¿Qué es la rendición de cuentas?</em> Instituto Federal de Acceso a la Información Pública.</li>
+        <li>Schein, E. H. (2010). <em>Organizational culture and leadership</em> (4.ª ed.). Jossey-Bass.</li>
+        <li>Schultz, T. W. (1961). Investment in human capital. <em>The American Economic Review, 51</em>(1), 1–17.</li>
+        <li>Scott, W. R. (2014). <em>Institutions and organizations</em> (4.ª ed.). SAGE.</li>
+        <li>Sen, A. (1999). <em>Development as freedom</em>. Oxford University Press.</li>
+        <li>Weber, M. (2002). <em>Economía y sociedad</em>. Fondo de Cultura Económica. (Obra original publicada en 1922).</li>
+        <li>Weiss, C. H. (1995). Nothing as practical as good theory. En J. P. Connell et al. (Eds.), <em>New approaches to evaluating community initiatives</em> (pp. 65–92). Aspen Institute.</li>
+        <li>Zimmerman, M. A. (2000). Empowerment theory. En J. Rappaport y E. Seidman (Eds.), <em>Handbook of community psychology</em> (pp. 43–63). Kluwer.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Normas, leyes y documentos institucionales</summary>
+      <ul>
+        <li>Comisión sobre Determinantes Sociales de la Salud. (2008). <em>Subsanar las desigualdades en una generación</em>. OMS.</li>
+        <li>European Network for Workplace Health Promotion. (1997). <em>Declaración de Luxemburgo</em>.</li>
+        <li>Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil. (2004).</li>
+        <li>Ley General de Desarrollo Social. (2004).</li>
+        <li>Ley General de Responsabilidades Administrativas. (2016).</li>
+        <li>NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo.</li>
+        <li>ONU. (2015). <em>Agenda 2030 para el Desarrollo Sostenible</em>.</li>
+        <li>OMS. (1948). <em>Constitución</em>. (1986). <em>Carta de Ottawa</em>. (2010). <em>Entornos laborales saludables</em>. (2016). <em>Declaración de Shanghái</em>.</li>
+        <li>PNUD. (1990). <em>Informe sobre desarrollo humano 1990</em>.</li>
+        <li>Datos de la central: Global Energy Monitor; Ley de la Empresa Pública del Estado, CFE, DOF 18 de marzo de 2025.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Autores que aportan las presentaciones</summary>
+      <ul>
+        <li>Arnstein, S. R. (1969). A ladder of citizen participation. <em>Journal of the American Institute of Planners, 35</em>(4), 216–224.</li>
+        <li>Beckhard, R. (1969). <em>Organization development</em>. Addison-Wesley.</li>
+        <li>Burke, W. W. y Litwin, G. H. (1992). A causal model of organizational performance and change. <em>Journal of Management, 18</em>(3), 523–545.</li>
+        <li>Cassetti, V. y Paredes-Carbonell, J. J. (2020). La teoría del cambio. <em>Gaceta Sanitaria, 34</em>(3), 305–307.</li>
+        <li>Dahl, R. A. (1985). <em>A preface to economic democracy</em>. University of California Press.</li>
+        <li>GIIN. Core characteristics of impact investing. UNEP FI. Principles for Responsible Banking y Principles for Positive Impact Finance.</li>
+        <li>ISO 37000:2021, gobernanza de las organizaciones. ISO 45003:2021, salud psicológica en el trabajo.</li>
+        <li>Karasek, R. A. (1979). Job demands, job decision latitude, and mental strain. <em>Administrative Science Quarterly, 24</em>(2), 285–308.</li>
+        <li>Pateman, C. (1970). <em>Participation and democratic theory</em>. Cambridge University Press.</li>
+        <li>Webb, S. y Webb, B. (1897). <em>Industrial democracy</em>. Longmans, Green & Co.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">
+    <div>
+      <strong style="color:var(--ink)">Lic. Guillermo Ruiz Fernández</strong><br>
+      Tópicos Selectos II · Maestría en Innovación Social y Gestión del Bienestar
+    </div>
+    <div>Síntesis del documento base de contenidos y de las presentaciones del seminario. Docente: Dr. Jorge Alfredo Jiménez Torres.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/driver.js@1.3.1/dist/driver.js.iife.js"></script>
+<script>
+  const q = document.getElementById("q");
+  const topics = [...document.querySelectorAll("[data-topic]")];
+  const empty = document.getElementById("empty");
+  const menuBtn = document.getElementById("menuBtn");
+  const nav = document.getElementById("navLinks");
+  const progress = document.getElementById("progress");
+
+  function norm(s) {
+    return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function visible(el) {
+    return !el.classList.contains("is-miss") && !el.classList.contains("is-filtered");
+  }
+  function applySearch() {
+    const term = norm(q.value.trim());
+    let shown = 0;
+    topics.forEach((el) => {
+      const ok = !term || norm(el.textContent).includes(term);
+      el.classList.toggle("is-miss", !ok);
+      if (visible(el)) shown++;
+      if (ok && term && el.tagName === "DETAILS" && !el.classList.contains("is-filtered")) el.open = true;
+    });
+    empty.style.display = shown ? "none" : "block";
+    document.querySelectorAll(".unit, #semGrid").forEach((box) => {
+      const any = [...box.querySelectorAll("[data-topic]")].some(visible);
+      box.classList.toggle("is-miss", Boolean(term) && !any);
+    });
+  }
+  q.addEventListener("input", applySearch);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && document.activeElement !== q) {
+      e.preventDefault();
+      q.focus();
+    }
+  });
+
+  menuBtn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+
+  document.getElementById("repFilters").addEventListener("click", (e) => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    [...e.currentTarget.children].forEach((b) => b.classList.remove("on"));
+    btn.classList.add("on");
+    const f = btn.dataset.filter;
+    document.querySelectorAll("#reports .rep").forEach((rep) => {
+      rep.classList.toggle("is-filtered", f !== "all" && rep.dataset.unit !== f);
+    });
+  });
+
+  const stage = document.getElementById("vizStage");
+  const vizCopy = document.getElementById("vizCopy");
+  const NS = "http://www.w3.org/2000/svg";
+  let cancelViz = function () {};
+  const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function svgEl(name, attrs) {
+    const node = document.createElementNS(NS, name);
+    Object.entries(attrs).forEach(function (pair) { node.setAttribute(pair[0], pair[1]); });
+    return node;
+  }
+  function setCopy(title, paragraphs, stat) {
+    vizCopy.replaceChildren();
+    if (stat) {
+      const s = document.createElement("div");
+      s.className = "stat";
+      s.textContent = stat;
+      vizCopy.appendChild(s);
+    }
+    const h = document.createElement("h3");
+    h.textContent = title;
+    vizCopy.appendChild(h);
+    paragraphs.forEach(function (text) {
+      const p = document.createElement("p");
+      p.textContent = text;
+      vizCopy.appendChild(p);
+    });
+  }
+
+  function drawHilo() {
+    const items = [
+      { id: "personas", x: 110, y: 86, label: "Personas", text: "Talento, capacidades y compromiso. La unidad 1 mira cómo se atrae, desarrolla y retiene ese saber." },
+      { id: "orgs", x: 320, y: 86, label: "Organizaciones", text: "Clima, cultura y liderazgo. La unidad 3 estudia cómo el trabajo cotidiano produce personas sanas y resultados sostenibles." },
+      { id: "estado", x: 530, y: 86, label: "Estado", text: "Instituciones, política social y servicios públicos. La unidad 2 pregunta cómo el Estado gobierna con la sociedad, no solo para ella." },
+      { id: "innova", x: 320, y: 230, label: "Innovación social", text: "Nuevas formas de organizar recursos, decisiones y participación. Es el puente entre los tres niveles, no un programa aparte." },
+      { id: "bien", x: 320, y: 360, label: "Bienestar", text: "El resultado de la unidad 4: salud física, mental y social, y libertades reales para vivir la vida que cada quien valora." }
+    ];
+    const linksH = [["personas", "innova"], ["orgs", "innova"], ["estado", "innova"], ["innova", "bien"]];
+    const svg = svgEl("svg", { viewBox: "0 0 640 430", role: "img", "aria-label": "Mapa de personas, organizaciones y Estado conectados por la innovación social hacia el bienestar" });
+    const byId = Object.fromEntries(items.map(function (d) { return [d.id, d]; }));
+    linksH.forEach(function (pair) {
+      const a = byId[pair[0]], b = byId[pair[1]];
+      svg.appendChild(svgEl("line", { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: "#c9bfae", "stroke-width": "2" }));
+    });
+    function paint(active) {
+      svg.querySelectorAll(".viz-node").forEach(function (g) { g.remove(); });
+      items.forEach(function (d) {
+        const on = d.id === active;
+        const g = svgEl("g", { class: "viz-node", tabindex: "0", role: "button", "aria-pressed": on ? "true" : "false", "aria-label": d.label });
+        g.appendChild(svgEl("circle", { cx: d.x, cy: d.y, r: on ? 46 : 40, fill: on ? "#0b3d30" : "#fffdf8", stroke: on ? "#e7c27a" : "#0e6b52", "stroke-width": on ? "4" : "2" }));
+        const t = svgEl("text", { x: d.x, y: d.y + 58, "text-anchor": "middle", fill: "#17211c", "font-size": "13", "font-family": "Outfit, sans-serif" });
+        t.textContent = d.label;
+        g.appendChild(t);
+        g.addEventListener("click", function () { paint(d.id); setCopy(d.label, [d.text]); });
+        g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); paint(d.id); setCopy(d.label, [d.text]); } });
+        svg.appendChild(g);
+      });
+    }
+    stage.replaceChildren(svg);
+    paint("innova");
+    setCopy("Innovación social", ["Las personas, las organizaciones y el Estado se influyen. Toca cada nodo para ver qué unidad del curso lo desarrolla. El bienestar es el resultado, no el punto de partida."]);
+  }
+
+  function drawCambio() {
+    const steps = [
+      { t: "Insumos", d: "Personas, tiempo, dinero y materiales. Sin ellos la cadena no arranca." },
+      { t: "Actividades", d: "Lo que el proyecto hace: documentar, capacitar, reunir, acompañar." },
+      { t: "Productos", d: "Lo que entrega de forma directa: un repositorio, un taller, un servicio." },
+      { t: "Resultados", d: "Cambios intermedios en conocimiento, conducta o condiciones." },
+      { t: "Impacto", d: "El cambio de largo plazo en la vida de las personas o de la comunidad." }
+    ];
+    const svg = svgEl("svg", { viewBox: "0 0 640 220", role: "img", "aria-label": "Cadena de la teoría del cambio, de insumos a impacto" });
+    const path = svgEl("path", { d: "M70 90 H570", fill: "none", stroke: "#c9bfae", "stroke-width": "3" });
+    svg.appendChild(path);
+    const dot = svgEl("circle", { r: "7", fill: "#b4532a", cx: "70", cy: "90" });
+    svg.appendChild(dot);
+    stage.replaceChildren(svg);
+    let chosen = 4;
+    function paint() {
+      svg.querySelectorAll(".viz-node").forEach(function (g) { g.remove(); });
+      steps.forEach(function (s, i) {
+        const x = 70 + i * 125;
+        const on = i === chosen;
+        const g = svgEl("g", { class: "viz-node", tabindex: "0", role: "button", "aria-label": s.t });
+        g.appendChild(svgEl("circle", { cx: x, cy: 90, r: on ? 28 : 22, fill: on ? "#0b3d30" : "#fffdf8", stroke: "#0e6b52", "stroke-width": "2" }));
+        const n = svgEl("text", { x: x, y: 95, "text-anchor": "middle", fill: on ? "#f4efe4" : "#17211c", "font-size": "13", "font-family": "Outfit, sans-serif" });
+        n.textContent = String(i + 1);
+        g.appendChild(n);
+        const label = svgEl("text", { x: x, y: 150, "text-anchor": "middle", fill: "#17211c", "font-size": "13", "font-family": "Outfit, sans-serif" });
+        label.textContent = s.t;
+        g.appendChild(label);
+        g.addEventListener("click", function () { chosen = i; paint(); setCopy(s.t, [s.d, "Entre este eslabón y el siguiente hay un supuesto: una condición que tiene que cumplirse para que la cadena no se rompa."]); });
+        svg.appendChild(g);
+      });
+    }
+    paint();
+    setCopy("De atrás hacia adelante", ["Weiss propone construir la ruta desde el impacto, no desde la actividad. El punto recorre la cadena. Toca un eslabón para leer qué tiene que pasar ahí.", "Su valor es hacer visibles los supuestos y medir resultados, no solo talleres realizados."]);
+    let raf = 0;
+    if (motionOk) {
+      const len = 500;
+      const t0 = performance.now();
+      function tick(now) {
+        const p = ((now - t0) % 4000) / 4000;
+        dot.setAttribute("cx", String(70 + p * len));
+        raf = requestAnimationFrame(tick);
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    cancelViz = function () { cancelAnimationFrame(raf); };
+  }
+
+  function drawCapas() {
+    const layers = [
+      { name: "Condiciones generales", d: "La capa exterior: contexto socioeconómico, cultural y ambiental. Aquí se decide la distribución de dinero, poder y recursos.", r: 168 },
+      { name: "Vida y trabajo", d: "Educación, empleo, ambiente laboral, vivienda, agua y servicios de salud. Es donde una organización y una política pública tienen palanca directa.", r: 132 },
+      { name: "Redes", d: "Apoyo familiar y cohesión comunitaria. La salud también se sostiene en vínculos, no solo en hábitos.", r: 96 },
+      { name: "Estilos de vida", d: "Alimentación, actividad física, tabaco y alcohol. Importan, y no explican solos las desigualdades.", r: 64 },
+      { name: "Individuo", d: "Edad, sexo y factores hereditarios. Es el centro del modelo de Dahlgren y Whitehead, no el único lugar donde actuar.", r: 34 }
+    ];
+    const svg = svgEl("svg", { viewBox: "0 0 640 400", role: "img", "aria-label": "Capas de los determinantes sociales de la salud" });
+    stage.replaceChildren(svg);
+    const colors = ["#d9efe6", "#c5e2d4", "#a9d2c0", "#7fbfa6", "#0e6b52"];
+    function paint(active) {
+      svg.replaceChildren();
+      layers.forEach(function (layer, i) {
+        const on = i === active;
+        const c = svgEl("circle", {
+          cx: 250, cy: 200, r: layer.r,
+          fill: colors[i],
+          stroke: on ? "#b4532a" : "#fffdf8",
+          "stroke-width": on ? "4" : "2",
+          class: "viz-node",
+          tabindex: "0",
+          role: "button",
+          "aria-label": layer.name
+        });
+        c.addEventListener("click", function () { paint(i); setCopy(layer.name, [layer.d]); });
+        c.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); paint(i); setCopy(layer.name, [layer.d]); }
+        });
+        svg.appendChild(c);
+      });
+      const cap = svgEl("text", { x: 470, y: 48, fill: "#5e675f", "font-size": "13", "font-family": "Outfit, sans-serif" });
+      cap.textContent = "Toca una capa";
+      svg.appendChild(cap);
+      layers.forEach(function (layer, i) {
+        const y = 78 + i * 52;
+        const row = svgEl("text", { x: 470, y: y, fill: i === active ? "#0b3d30" : "#17211c", "font-size": "14", "font-weight": i === active ? "600" : "500", "font-family": "Outfit, sans-serif" });
+        row.textContent = (5 - i) + ". " + layer.name;
+        svg.appendChild(row);
+      });
+    }
+    paint(0);
+    setCopy("Condiciones generales", [layers[0].d, "Las diferencias evitables e injustas entre grupos se llaman inequidades. Actuar solo en el centro —el individuo— deja intacta la capa que las produce."]);
+  }
+
+  function drawIdh() {
+    const wrap = document.createElement("div");
+    wrap.innerHTML =
+      '<div class="sliders">' +
+      '<label>Salud <span data-out="salud">0.90</span><input type="range" min="5" max="100" value="90" data-k="salud" aria-label="Índice de salud"></label>' +
+      '<label>Educación <span data-out="edu">0.88</span><input type="range" min="5" max="100" value="88" data-k="edu" aria-label="Índice de educación"></label>' +
+      '<label>Ingreso <span data-out="ing">0.40</span><input type="range" min="5" max="100" value="40" data-k="ing" aria-label="Índice de ingreso"></label>' +
+      "</div>" +
+      '<div class="bars">' +
+      '<div class="bar-row"><span>Salud</span><div class="bar"><i data-bar="salud"></i></div><span data-pct="salud"></span></div>' +
+      '<div class="bar-row"><span>Educación</span><div class="bar"><i data-bar="edu"></i></div><span data-pct="edu"></span></div>' +
+      '<div class="bar-row"><span>Ingreso</span><div class="bar"><i data-bar="ing" style="background:#b4532a"></i></div><span data-pct="ing"></span></div>' +
+      "</div>";
+    stage.replaceChildren(wrap);
+    function band(v) {
+      if (v < 0.55) return "bajo";
+      if (v < 0.7) return "medio";
+      if (v < 0.8) return "alto";
+      return "muy alto";
+    }
+    function refresh() {
+      const vals = {};
+      wrap.querySelectorAll("input").forEach(function (input) {
+        vals[input.dataset.k] = Number(input.value) / 100;
+      });
+      Object.keys(vals).forEach(function (k) {
+        const n = vals[k].toFixed(2);
+        wrap.querySelector('[data-out="' + k + '"]').textContent = n;
+        wrap.querySelector('[data-pct="' + k + '"]').textContent = n;
+        wrap.querySelector('[data-bar="' + k + '"]').style.width = (vals[k] * 100) + "%";
+      });
+      const geo = Math.cbrt(vals.salud * vals.edu * vals.ing);
+      const ari = (vals.salud + vals.edu + vals.ing) / 3;
+      setCopy("Media geométrica", [
+        "El IDH no promedia de cualquier forma. Usa una media geométrica para que una dimensión alta no tape el fracaso de otra.",
+        "Media aritmética de estos tres índices: " + ari.toFixed(2) + ". Media geométrica: " + geo.toFixed(2) + ". La diferencia es el costo de la dimensión que se queda atrás.",
+        "Con este valor el desarrollo se leería como " + band(geo) + ". En la vida real el ingreso entra en logaritmo, porque el dinero extra importa menos cuando ya se tiene mucho. Aquí los controles ya son índices entre 0 y 1."
+      ], geo.toFixed(2));
+    }
+    wrap.addEventListener("input", refresh);
+    refresh();
+  }
+
+  const drawers = { hilo: drawHilo, cambio: drawCambio, capas: drawCapas, idh: drawIdh };
+  function showViz(name) {
+    cancelViz();
+    cancelViz = function () {};
+    drawers[name]();
+  }
+  document.getElementById("vizTabs").addEventListener("click", function (e) {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    [...e.currentTarget.children].forEach(function (b) { b.classList.remove("on"); b.setAttribute("aria-selected", "false"); });
+    btn.classList.add("on");
+    btn.setAttribute("aria-selected", "true");
+    showViz(btn.dataset.viz);
+  });
+  showViz("hilo");
+
+  const links = [...document.querySelectorAll(".nav-links a")];
+  const sections = links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  function onScroll() {
+    const y = window.scrollY;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + "%";
+    let current = sections[0];
+    sections.forEach((sec) => { if (sec.offsetTop - 90 <= y) current = sec; });
+    links.forEach((a) => a.classList.toggle("active", current && a.getAttribute("href") === "#" + current.id));
+  }
+  document.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  const tourBtn = document.getElementById("tourBtn");
+  if (window.driver && window.driver.js && tourBtn) {
+    const tour = window.driver.js.driver({
+      showProgress: true,
+      smoothScroll: true,
+      allowClose: true,
+      overlayOpacity: 0.55,
+      stagePadding: 8,
+      stageRadius: 16,
+      nextBtnText: "Siguiente",
+      prevBtnText: "Anterior",
+      doneBtnText: "Listo",
+      progressText: "{{current}} de {{total}}",
+      popoverClass: "ts-tour",
+      onHighlightStarted: function (element) {
+        if (tour._placing) return;
+        const mobile = getComputedStyle(menuBtn).display !== "none";
+        if (!mobile) return;
+        const inNav = element && element.closest && element.closest("#navLinks");
+        const open = Boolean(inNav);
+        const changed = nav.classList.contains("open") !== open;
+        nav.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        if (!changed) return;
+        tour._placing = true;
+        requestAnimationFrame(function () {
+          tour.refresh();
+          tour._placing = false;
+        });
+      },
+      onDestroyed: function () {
+        nav.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        try { localStorage.setItem("ts2-tour-v1", "1"); } catch (e) {}
+      },
+      steps: [
+        {
+          element: "#inicio h1",
+          popover: {
+            title: "El argumento del curso",
+            description: "El bienestar se construye en tres niveles: personas, organizaciones y Estado. Esta página reúne las cuatro unidades, las figuras y el seminario.",
+            side: "bottom",
+            align: "start"
+          }
+        },
+        {
+          element: ".thesis",
+          popover: {
+            title: "El hilo conductor",
+            description: "La innovación social conecta los tres niveles. El resultado que se busca es bienestar: físico, mental, social y con libertades reales.",
+            side: "left",
+            align: "start"
+          }
+        },
+        {
+          element: "#navLinks",
+          popover: {
+            title: "Muévete por secciones",
+            description: "Desde aquí saltas al mapa, las figuras, cada unidad, las respuestas de la central, el seminario y el glosario.",
+            side: "bottom",
+            align: "end"
+          }
+        },
+        {
+          element: "#q",
+          popover: {
+            title: "Busca un concepto",
+            description: "Escribe un autor, una norma o un tema. La página abre los apartados que coinciden. La tecla / también enfoca esta caja.",
+            side: "bottom",
+            align: "end"
+          }
+        },
+        {
+          element: "#vizTabs",
+          popover: {
+            title: "Figuras interactivas",
+            description: "Cuatro visualizaciones: el hilo del curso, la teoría del cambio, los determinantes de la salud y el índice de desarrollo. Toca un nodo o mueve los controles.",
+            side: "bottom",
+            align: "start"
+          }
+        },
+        {
+          element: "#mapa",
+          popover: {
+            title: "Cuatro unidades",
+            description: "Talento, Estado, organizaciones saludables y salud. Cada tarjeta abre la unidad completa, con temas que se despliegan.",
+            side: "top",
+            align: "start"
+          }
+        },
+        {
+          element: "#u1",
+          popover: {
+            title: "Así se lee una unidad",
+            description: "Arriba está la idea central. Cada tema se abre al pulsarlo. Al final hay un puente hacia cómo se ve eso en la central.",
+            side: "top",
+            align: "start"
+          }
+        },
+        {
+          element: "#central",
+          popover: {
+            title: "Respuestas desde la central",
+            description: "Los reportes están respondidos desde Servicios Generales. Puedes filtrarlos por unidad.",
+            side: "top",
+            align: "start"
+          }
+        },
+        {
+          element: "#seminario",
+          popover: {
+            title: "El seminario",
+            description: "Ocho presentaciones amplían el curso: democracia industrial, talento, finanzas éticas, ONG, salud ocupacional, desarrollo humano, inclusión y teoría del cambio.",
+            side: "top",
+            align: "start"
+          }
+        },
+        {
+          element: "#glosario",
+          popover: {
+            title: "Glosario y fuentes",
+            description: "Los conceptos clave quedan definidos aquí. Más abajo están las lecturas y las referencias. Puedes volver a abrir este recorrido con el botón Recorrido.",
+            side: "top",
+            align: "start"
+          }
+        }
+      ]
+    });
+    tourBtn.addEventListener("click", function () {
+      nav.classList.remove("open");
+      tour.drive();
+    });
+    let seen = false;
+    try { seen = localStorage.getItem("ts2-tour-v1") === "1"; } catch (e) {}
+    if (!seen) {
+      window.setTimeout(function () { tour.drive(); }, 700);
+    }
+  }
+</script>
+</body>
+</html>
